@@ -1,4 +1,4 @@
-## ### Problema: dado un vector V de n elementos, escriba una función para buscar un elemento dado x en el vector V.
+### Problema: dado un vector V de n elementos, escriba una función para buscar un elemento dado x en el vector V.
 
 **Ejemplos:**
 1. Si V[ ] = {1, 2, 5, 3, 8, 7, 10}
@@ -35,23 +35,24 @@ Si se llega al final del vector y no se lo encontró, se retorna -1, como valor 
 `
 
 ### Ejemplo de uso
-`#include <iostream>`
-`#include <enciclopedia.h>   // acá tiene que estar BusquedaLineal`
+`#include <iostream>
+#include <enciclopedia.h>   // acá tiene que estar BusquedaLineal
 
-`using namespace std;`
+using namespace std;
 
-`int main(void){`
-    `int vector[] = { 2, 3, 4, 10, 40 };`
-    `int x = 4;`
-    `int TL = sizeof(vector) / sizeof(vector[0]);`
+int main(void){
+    int vector[] = { 2, 3, 4, 10, 40 };
+    int x = 4;
+    int TL = sizeof(vector) / sizeof(vector[0]);
     
-    `if (BusquedaLineal(vector, TL, x) == -1)`
-        `cout << x << " no se encuentra en el vector";`
-    `else`
-        `cout << x << " se encuentra en la posicion " << resultado;`
+    if (BusquedaLineal(vector, TL, x) == -1)
+        cout << x << " no se encuentra en el vector";
+    else
+        cout << x << " se encuentra en la posicion " << resultado;
     
-    `return 0;`
-`}`
+    return 0;
+}
+`
 
 
 **Complejidad:** O(n)
