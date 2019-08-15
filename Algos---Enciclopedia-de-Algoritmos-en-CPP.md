@@ -8,7 +8,7 @@ Una "**enciclopedia de algoritmos en C++"** escrita por quienes quieran colabora
 Buscaremos una forma práctica de poder dejar publicados los algoritmos en la web, para que el resultado pueda ser disfrutado por la mayor cantidad de estudiantes posibles.
 
 **Cómo surge Algos?**
-En la UTN Santa Fe organizamos desde hace muchos años la [Competencia de Programación TecnoMate](http://www.tecnomate.xyz) (es la competencia de programación más linda de Argentina), y también tenemos un [Taller de Programación C++](https://tecnomate.xyz/taller-programacion-cpp/) para alumnos de escuelas secundarias, donde se aprenden los conceptos básicos de programación en C++.
+En la UTN Santa Fe organizamos desde hace muchos años la [Competencia de Programación TecnoMate](http://www.tecnomate.xyz) (es la competencia de programación más linda de Argentina... ;), y también organizamos un [Taller de Programación C++](https://tecnomate.xyz/taller-programacion-cpp/) para alumnos de escuelas secundarias, donde se aprenden los conceptos básicos de programación en C++.
 Con la intención de compartir algoritmos que los estudiantes aplican cotidianamente cuando resuelven problemas ó participan en competencias de programación pensamos en este repositorio en GitHub, para "poner un poco de orden" y facilitar un recorrido por algoritmos de diferente dificultad en el camino que se recorre cuando se aprende a programar.
 
 
