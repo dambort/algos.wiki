@@ -25,4 +25,5 @@ Disponible en [ejemplo búsqueda lineal](https://github.com/dambort/algos/blob/m
 **Complejidad:** O(n)
 
 ### En IdeOne
-<script src="https://ideone.com/e.js/G65uEu" type="text/javascript" ></script>
+Ver código y ejecución en [código online Búsqueda Lineal](https://ideone.com/G65uEu)
+
