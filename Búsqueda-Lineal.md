@@ -23,3 +23,6 @@ Disponible en [enciclopedia de algoritmos en c++](https://github.com/dambort/alg
 Disponible en [ejemplo búsqueda lineal](https://github.com/dambort/algos/blob/master/demo-busqueda-lineal.cpp)
 
 **Complejidad:** O(n)
+
+### En IdeOne
+<script src="https://ideone.com/e.js/G65uEu" type="text/javascript" ></script>
