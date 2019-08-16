@@ -27,3 +27,8 @@ Disponible en [ejemplo búsqueda lineal](https://github.com/dambort/algos/blob/m
 ### En Ideone
 Ver código y ejecución en línea en [Búsqueda Lineal en Ideone](https://ideone.com/G65uEu)
 
+### Problemas en sitios jueces que se pueden resolver con búsqueda lineal de un elemento en un vector.
+- alguno en URI
+- alguno en OmegaUp....
+
+
