@@ -18,8 +18,6 @@ Si se llega al final del vector y no se lo encontró, se retorna -1, como valor 
 
 ### Código
 `int BusquedaLineal(int vector[], int TL, int x){
-    // La funcion retorna -1 si x no se encuentra en el vector
-    // en otro caso retorna el valor del subindice donde esta x
     int i=0;
     bool encontrado=false;
     
