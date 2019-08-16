@@ -17,40 +17,9 @@ Si se lo encuentra se retorna la posición de x}
 Si se llega al final del vector y no se lo encontró, se retorna -1, como valor que indica que x no se encuentra en el vector.
 
 ### Código
-`int BusquedaLineal(int vector[], int TL, int x){
-    int i=0;
-    bool encontrado=false;
-    
-    while (!encontrado and i<TL)
-        if (vector[i] == x)
-            encontrado=true;
-        else
-            i++;
-
-    if (encontrado) return i;
-    else return -1;
-}
-`
+Disponible en [enciclopedia de algoritmos en c++](https://github.com/dambort/algos/blob/master/enciclopedia.cpp)
 
 ### Ejemplo de uso
-`#include <iostream>
-#include <enciclopedia.h>   // acá tiene que estar BusquedaLineal
-
-using namespace std;
-
-int main(void){
-    int vector[] = { 2, 3, 4, 10, 40 };
-    int x = 4;
-    int TL = sizeof(vector) / sizeof(vector[0]);
-    
-    if (BusquedaLineal(vector, TL, x) == -1)
-        cout << x << " no se encuentra en el vector";
-    else
-        cout << x << " se encuentra en la posicion " << resultado;
-    
-    return 0;
-}
-`
-
+Disponible en [ejemplo búsqueda lineal](https://github.com/dambort/algos/blob/master/demo-busqueda-lineal.cpp)
 
 **Complejidad:** O(n)
