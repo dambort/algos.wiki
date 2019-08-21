@@ -25,4 +25,4 @@ Disponible en [Criba de Eratóstenes](https://github.com/dambort/algos/blob/mast
 Disponible en [ejemplo Criba de Eratóstenes](https://github.com/dambort/algos/blob/master/demo-criba-eratostenes.cpp)
 
 ### Complejidad: 
-La complejidad de la Criba de Eratóstenes es lineal, es decir, o(n).
+La complejidad de la Criba de Eratóstenes es lineal, es decir, O(n).
