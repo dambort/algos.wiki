@@ -19,8 +19,9 @@ Salida: 2 3 5 7 11 13 17 19 23
 𝑝≤n.
 
 ### Código:
+Disponible en [Criba de Eratóstenes](https://github.com/dambort/algos/blob/master/criba-eratostenes.cpp)
 
 ### Ejemplo de uso:
-Disponible en [Criba de Eratóstenes](https://github.com/dambort/algos/blob/master/criba-eratostenes.cpp)
+
 
 ### Complejidad: 
