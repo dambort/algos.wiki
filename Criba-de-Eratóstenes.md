@@ -28,4 +28,4 @@ La complejidad de la Criba de Eratóstenes es lineal, es decir, O(n).
 
 
 ### Problemas en sitios jueces:
-[Números Primos](https://omegaup.com/arena/problem/Numeros-primos#problems)
+omegaUp: [Números Primos](https://omegaup.com/arena/problem/Numeros-primos#problems)
