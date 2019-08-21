@@ -4,40 +4,40 @@
 _Lista en proceso de creación, organización, ampliación, etc...!_
 
 ### Tema: Algoritmos principiantes
-Intercambio del valor de dos variables del mismo tipo (en construcción)
-Menor de dos valores (en construcción)
+* Intercambio del valor de dos variables del mismo tipo (en construcción)
+* Menor de dos valores (en construcción)
 
 ### Tema: Números enteros
-Determinar si un número entero es capícua  (iterativo y recursivo)
-Determinar si un número entero es primo.    
-Determinar los números primos en un rango determinado por Criba de Eratóstenes. (Juan Pablo) 
-Determinar si dos números son amigos. (Gonzalo)
-Conversión de decimal a binario, octal, hexa y viceversa
-Factorial (iterativo y recursivo)
-Fibonacci (iterativo y recursivo)
-Fibonacci por fórmula ?
-Potencia de base y exponente entero (iterativo y recursivo)
-Triángulo de Pascal.
+* Determinar si un número entero es capícua  (iterativo y recursivo)
+* Determinar si un número entero es primo.    
+* Determinar los números primos en un rango determinado por Criba de Eratóstenes. (Juan Pablo) 
+* Determinar si dos números son amigos. (Gonzalo)
+* Conversión de decimal a binario, octal, hexa y viceversa
+* Factorial (iterativo y recursivo)
+* Fibonacci (iterativo y recursivo)
+* Fibonacci por fórmula ?
+* Potencia de base y exponente entero (iterativo y recursivo)
+* Triángulo de Pascal.
 
 Raíz Cuadrada.
 
 ### Operaciones sobre Vectores
-Búsqueda secuencial de un valor (Daniel) (HECHO!)
-Búsqueda binaria (Fer)
-Ordenamiento Burbuja (Fer)
-Ordenamiento Selección (Fer)
-Ordenamiento Inserción (Fer)
-Ordenamiento Intercambio
-Ordenamiento Mergesort (Fer)
-Ordenamiento Quicksort
-Merge de dos vectores (Fer)
+* Búsqueda secuencial de un valor (Daniel) (HECHO!)
+* Búsqueda binaria (Fer)
+* Ordenamiento Burbuja (Fer)
+* Ordenamiento Selección (Fer)
+* Ordenamiento Inserción (Fer)
+* Ordenamiento Intercambio
+* Ordenamiento Mergesort (Fer)
+* Ordenamiento Quicksort
+* Merge de dos vectores (Fer)
 
 ### Matrices
-Multiplicación de Matrices
+* Multiplicación de Matrices
 
 
 ### Recursión:
-Torres de Hanoi
-Potencia de base y exponente entero
-Búsqueda Binaria en versión recursiva
+* Torres de Hanoi
+* Potencia de base y exponente entero
+* Búsqueda Binaria en versión recursiva
 
