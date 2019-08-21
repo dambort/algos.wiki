@@ -22,6 +22,6 @@ Salida: 2 3 5 7 11 13 17 19 23
 Disponible en [Criba de Eratóstenes](https://github.com/dambort/algos/blob/master/criba-eratostenes.cpp)
 
 ### Ejemplo de uso:
-
+Disponible en [ejemplo Criba de Eratóstenes](https://github.com/dambort/algos/blob/master/demo-criba-eratostenes.cpp)
 
 ### Complejidad: 
