@@ -4,11 +4,9 @@ iguales a n.
 
 
 ### Ejemplos:
-Entrada: n = 10
-Salida: 2 3 5 7
+Entrada: n = 10; Salida: 2 3 5 7
 
-Entrada n = 23
-Salida: 2 3 5 7 11 13 17 19 23
+Entrada n = 23; Salida: 2 3 5 7 11 13 17 19 23
 
 ### Idea del algoritmo:
 1. Se crea un arreglo de tipo booleano de tamaño n+1.
