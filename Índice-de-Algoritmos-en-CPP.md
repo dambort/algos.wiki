@@ -7,6 +7,15 @@ _Lista en proceso de creación, organización, ampliación, etc...!_
 * Intercambio del valor de dos variables del mismo tipo (en construcción)
 * Menor de dos valores (en construcción)
 
+### Tema: Estructuras de control condicionales
+* Mayor de 3 enteros.
+* Determinar si un año es bisiesto.
+
+### Tema: Estructuras de control repetitivas
+* Mayor de N elementos, leídos por teclado
+* Sumatoria de los números 1..N (versión iterativa)
+* Sumatoria de los números 1..N (versión con fórmula)
+
 ### Tema: Números enteros
 * Determinar si un número entero es capícua  (iterativo y recursivo)
 * Determinar si un número entero es primo.    
@@ -24,13 +33,13 @@ Raíz Cuadrada.
 ### Operaciones sobre Vectores
 * Búsqueda secuencial de un valor (Daniel) (HECHO!)
 * Búsqueda binaria (Fer)
+* Merge de dos vectores (Fer)
 * Ordenamiento Burbuja (Fer)
 * Ordenamiento Selección (Fer)
 * Ordenamiento Inserción (Fer)
 * Ordenamiento Intercambio
 * Ordenamiento Mergesort (Fer)
 * Ordenamiento Quicksort
-* Merge de dos vectores (Fer)
 
 ### Matrices
 * Multiplicación de Matrices
