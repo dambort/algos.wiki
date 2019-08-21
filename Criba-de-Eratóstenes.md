@@ -1,4 +1,5 @@
-### Problema: dado un natural n, escriba una función que busque todos los primos menores o 
+### Problema: 
+Dado un natural n, escriba una función que busque todos los primos menores o 
 iguales a n.
 
 
