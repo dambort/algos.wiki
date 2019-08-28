@@ -32,7 +32,7 @@ Raíz Cuadrada.
 
 ### Operaciones sobre Vectores
 * [Búsqueda Secuencial](https://github.com/dambort/algos/wiki/B%C3%BAsqueda-Lineal)
-* Búsqueda binaria (Fer)
+* [Búsqueda Binaria](https://github.com/dambort/algos/wiki/B%C3%BAsqueda-Binaria) (en construcción)
 * Merge de dos vectores (Fer)
 * Ordenamiento Burbuja (Fer)
 * Ordenamiento Selección (Fer)
