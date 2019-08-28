@@ -10,10 +10,10 @@ Entrada n = 23; Salida: 2 3 5 7 11 13 17 19 23
 
 ### Idea del algoritmo:
 1. Se crea un arreglo de tipo booleano de tamaño n+1.
-2. Empezando por el número 2, se “tachan” todas las posiciones que sean múltiplos de 
+2. Empezando por el número 2, se “tachan” todas las posiciones que sean múltiplos de 2.
 2. Esto se realiza asignando el valor 0 a dichas posiciones.
 3. Luego, partiendo de la siguiente posición (p) que no tenga asignado valor 0, se 
-“tachan” todas las posiciones que sean múltiplos p. Este paso se realiza mientras 
+“tachan” todas las posiciones que sean múltiplos de p. Este paso se realiza mientras 
 𝑝≤n.
 
 ### Código:
