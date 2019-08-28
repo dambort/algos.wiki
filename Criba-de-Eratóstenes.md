@@ -22,6 +22,9 @@ Disponible en [Criba de Eratóstenes](https://github.com/dambort/algos/blob/mast
 ### Ejemplo de uso:
 Disponible en [ejemplo Criba de Eratóstenes](https://github.com/dambort/algos/blob/master/demo-criba-eratostenes.cpp)
 
+### Explicación animada:
+En el artículo de Wikipedia: [Criba de Eratóstenes y Criba de Euler](https://es.wikipedia.org/wiki/Criba_de_Erat%C3%B3stenes)
+
 ### Complejidad: 
 La complejidad de la Criba de Eratóstenes: O(N * log(log N)), una complejidad muy cercana -apenas superior- a la lineal.
 
