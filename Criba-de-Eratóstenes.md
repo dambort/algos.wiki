@@ -23,9 +23,7 @@ Disponible en [Criba de Eratóstenes](https://github.com/dambort/algos/blob/mast
 Disponible en [ejemplo Criba de Eratóstenes](https://github.com/dambort/algos/blob/master/demo-criba-eratostenes.cpp)
 
 ### Complejidad: 
-La complejidad de la Criba de Eratóstenes es lineal, es decir, O(n).
-
-
+La complejidad de la Criba de Eratóstenes: O(N * log(log N)), una complejidad muy cercana -apenas superior- a la lineal.
 
 ### Problemas en sitios jueces:
 omegaUp: [Números Primos](https://omegaup.com/arena/problem/Numeros-primos#problems)
