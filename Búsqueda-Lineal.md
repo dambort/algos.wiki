@@ -17,7 +17,7 @@ Si se lo encuentra se retorna la posición de x}
 Si se llega al final del vector y no se lo encontró, se retorna -1, como valor que indica que x no se encuentra en el vector.
 
 ### Código
-Disponible en [enciclopedia de algoritmos en c++](https://github.com/dambort/algos/blob/master/enciclopedia.cpp)
+Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/busqueda-lineal.cpp)
 
 ### Ejemplo de uso
 Disponible en [ejemplo búsqueda lineal](https://github.com/dambort/algos/blob/master/demo-busqueda-lineal.cpp)
