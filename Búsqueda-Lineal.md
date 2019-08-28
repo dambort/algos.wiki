@@ -30,4 +30,5 @@ Ver código y ejecución en línea en [Búsqueda Lineal en Ideone](https://ideon
 ### Problemas en sitios jueces que se pueden resolver con búsqueda lineal de un elemento en un vector.
 - 
 
+Colaborador autor del artículo: Daniel Ambort
 
