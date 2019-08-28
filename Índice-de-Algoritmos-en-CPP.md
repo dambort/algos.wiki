@@ -31,7 +31,7 @@ _Lista en proceso de creación, organización, ampliación, etc...!_
 Raíz Cuadrada.
 
 ### Operaciones sobre Vectores
-* Búsqueda secuencial de un valor (Daniel) (HECHO!)
+* [Búsqueda Secuencial](https://github.com/dambort/algos/wiki/B%C3%BAsqueda-Lineal)
 * Búsqueda binaria (Fer)
 * Merge de dos vectores (Fer)
 * Ordenamiento Burbuja (Fer)
