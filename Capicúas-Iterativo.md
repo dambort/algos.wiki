@@ -2,14 +2,10 @@
 
 **Ejemplos:**
 1. Si num = 14541
-Retorna: true
-
-El número es capicúa.
+Retorna: true; El número es capicúa.
 
 2. Si 12322
-Retorna: false
-
-El número no es capicúa.
+Retorna: false; El número no es capicúa.
 
 ### Idea del algoritmo:
 * Se desglosa el número y se guarda de manera inversa en una variable.
@@ -17,10 +13,10 @@ El número no es capicúa.
 * Se retorna un valor booleano dependiendo del resultado obtenido.
 
 ### Código
-Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/capicua-iterativo.cpp)
+Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/capicuas-iterativo.cpp)
 
 ### Ejemplo de uso
-Disponible en [ejemplo búsqueda lineal](https://github.com/dambort/algos/blob/master/demo-capicua-iterativo.cpp)
+Disponible en [ejemplo capicúas iterativos](https://github.com/dambort/algos/blob/master/demo-capicuas-iterativo.cpp)
 
 **Complejidad:** -
 
