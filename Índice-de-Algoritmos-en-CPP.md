@@ -17,7 +17,7 @@ _Lista en proceso de creación, organización, ampliación, etc...!_
 * Sumatoria de los números 1..N (versión con fórmula)
 
 ### Tema: Números enteros
-* Determinar si un número entero es capícua  (iterativo y recursivo)
+* Determinar si un número entero es capícua ([iterativo](https://github.com/dambort/algos/wiki/Capic%C3%BAas-Iterativo) y [recursivo](https://github.com/dambort/algos/wiki/Capicúas-Recursivo))
 * Determinar si un número entero es primo.    
 * Determinar los números primos en un rango determinado por Criba de Eratóstenes. (Juan Pablo) 
 * Determinar si dos números son amigos. (Gonzalo)
