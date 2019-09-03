@@ -1,10 +1,10 @@
 ### Problema: Escriba una función para determinar si un número entero es capicúa (palindromo).
 
 **Ejemplos:**
-1. Si num = 14541
+1. Si num = 14541 
 Retorna: true; El número es capicúa.
 
-2. Si 12322
+2. Si num = 12322 
 Retorna: false; El número no es capicúa.
 
 ### Idea del algoritmo:
