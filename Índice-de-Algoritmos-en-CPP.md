@@ -22,7 +22,7 @@ _Lista en proceso de creación, organización, ampliación, etc...!_
 * Determinar los números primos en un rango determinado por Criba de Eratóstenes. (Juan Pablo) 
 * Determinar si dos números son amigos. (Gonzalo)
 * Conversión de decimal a binario, octal, hexa y viceversa
-* Factorial (iterativo y recursivo)
+* Factorial (iterativo y recursivo)(Gonzalo)
 * Fibonacci (iterativo y recursivo)
 * Fibonacci por fórmula ?
 * Potencia de base y exponente entero (iterativo y recursivo)
