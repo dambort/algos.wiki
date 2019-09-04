@@ -13,11 +13,11 @@ Hay que tener en cuenta que para que un año sea bisiesto, este tiene que ser di
 
 
 ### Código: 
-Disponible en bl[Año Bisiesto](https://github.com/dambort/algos/blob/master/busqueda-lineal.cpp)
+Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/busqueda-lineal.cpp)
 
 
 ### Ejemplo de uso:
- Disponible en https://github.com/dambort/algos/blob/master/demo-a%C3%B1obisiesto.cpp
+ Disponible en [Ejemplo Año Bisiesto](https://github.com/dambort/algos/blob/master/demo-a%C3%B1obisiesto.cpp)
 
 **Complejidad:** O(n)
 
