@@ -26,7 +26,7 @@ _Lista en proceso de creación, organización, ampliación, etc...!_
 * Fibonacci (iterativo y recursivo)
 * Fibonacci por fórmula ?
 * Potencia de base y exponente entero (iterativo y recursivo)
-* Triángulo de Pascal.
+* Triángulo de Pascal. (Yaco)
 
 Raíz Cuadrada.
 
