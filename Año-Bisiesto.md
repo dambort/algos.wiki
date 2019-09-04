@@ -23,7 +23,7 @@ Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blo
 **Complejidad:** O(n)
 
 ### Problemas en sitios jueces:
-- OmegaUp: https://omegaup.com/arena/problem/1-Bisiesto#problems
+- OmegaUp: [Problema OmegaUp](https://omegaup.com/arena/problem/1-Bisiesto#problems)
 
 Colaborador autor del artículo: 
-* Wikipedia: https://es.wikipedia.org/wiki/A%C3%B1o_bisiesto
+* Wikipedia: [Año Bisiesto](https://es.wikipedia.org/wiki/A%C3%B1o_bisiesto)
