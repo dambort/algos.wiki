@@ -15,7 +15,7 @@ todos los números en el intervalo [2,n] para verificar si el numero es divisibl
 Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/esPrimo-lineal.cpp)
 
 ### Ejemplo de uso
-Disponible en [ejemplo búsqueda lineal](https://github.com/dambort/algos/blob/master/demo-esPrimo-lineal.cpp)
+Disponible en [primo lineal](https://github.com/dambort/algos/blob/master/demo-esPrimo-lineal.cpp)
 
 **Complejidad:** O(n)
 
