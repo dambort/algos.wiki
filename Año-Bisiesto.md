@@ -8,20 +8,18 @@
 2. Entrada: Año = 2019.
    Salida : El Año no es Bisiesto.
 
-### Idea del algoritmo:
+### Idea del algoritmo: Hay que tener en cuenta que para que un año sea bisiesto, este tiene que ser divisible por 4, excepto el ultimo dígito de cada siglo (divisible por 100), a excepción que el año sea divisible por 400.
 
 
-### Código
+### Código: Disponible en https://github.com/dambort/algos/blob/master/busqueda-lineal.cpp
 
 
-### Ejemplo de uso
+### Ejemplo de uso: Disponible en https://github.com/dambort/algos/blob/master/demo-a%C3%B1obisiesto.cpp
 
 **Complejidad:** O(n)
 
-### En Ideone
-
-
-### Problemas en sitios jueces que se pueden resolver con búsqueda lineal de un elemento en un vector.
-- 
+### Problemas en sitios jueces:
+- OmegaUp: https://omegaup.com/arena/problem/1-Bisiesto#problems
 
 Colaborador autor del artículo: 
+* https://es.wikipedia.org/wiki/A%C3%B1o_bisiesto
