@@ -1,5 +1,6 @@
-(En construccion)
-### Año Bisiesto: Año que contiene 366 días en vez de 365, el suceso ocurre cada 4 años, este día lo toma febrero por lo que contiene 29 días en vez de 28. 
+
+### Año Bisiesto: 
+Año que contiene 366 días en vez de 365, el suceso ocurre cada 4 años, este día lo toma febrero por lo que contiene 29 días en vez de 28. 
 ### Problema: Escriba una función que permita identificar si el año ingresado es o no Año Bisiesto.
 
 **Ejemplos:**
@@ -25,4 +26,4 @@ Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blo
 - OmegaUp: https://omegaup.com/arena/problem/1-Bisiesto#problems
 
 Colaborador autor del artículo: 
-* https://es.wikipedia.org/wiki/A%C3%B1o_bisiesto
+* Wikipedia: https://es.wikipedia.org/wiki/A%C3%B1o_bisiesto
