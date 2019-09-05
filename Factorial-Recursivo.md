@@ -8,13 +8,12 @@
 3. Si n = 15, Salida: 1307674368000
 
 ### Idea del algoritmo:
-se almacena en una variable auxiliar 
-
-a aux se le asigna el factorial ya calculado (aux) multiplicado por n (valor de i)
-		aux= (aux)*i; // [n! = (n-1)! * n]
+* Si el numero ingresado es distinto de 0 se llama de forma recursiva a la función factorial con n-1 como parametro
+* El resultado retornado se multiplica por n y se retorna.
+* Cuando n=0 se calcula el caso base, 0 factorial (0! = 1), retornando 1.
 
 ### Código
-Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/factorial-recursivo.cpp)
+Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos), [factorial-recursivo](https://github.com/dambort/algos/blob/master/factorial-recursivo.cpp)
 
 ### Ejemplo de uso
 Disponible en [ejemplo factorial recursivo](https://github.com/dambort/algos/blob/master/demo-factorial-recursivo.cpp)
