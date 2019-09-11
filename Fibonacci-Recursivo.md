@@ -14,5 +14,5 @@ La sucesion de Fibonacci es una sucesion infinita de numeros naturales que tiene
 Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/fibonacci-recursivo.cpp)
 
 ### Ejemplo de uso
-Disponible en [fibonacci iterativo](https://github.com/dambort/algos/blob/master/demo-fibonacci-recursivo.cpp)
+Disponible en [fibonacci recursivo](https://github.com/dambort/algos/blob/master/demo-fibonacci-recursivo.cpp)
 
