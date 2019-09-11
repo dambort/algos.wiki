@@ -2,20 +2,33 @@
 Escriba los pasos necesarios para ganar el juego llamado "Torres de Hanoi" siendo n el número de discos.
 
 ### Ejemplos:
-Entrada
+Entrada:
+
 3
+
 A
+
 B
+
 C
 
+
 Salida:
+
 Mover el disco 1 desde la barra A a la barra B
+
 Mover el disco 2 desde la barra A a la barra C
+
 Mover el disco 1 desde la barra B a la barra C
+
 Mover el disco 3 desde la barra A a la barra B
+
 Mover el disco 1 desde la barra C a la barra A
+
 Mover el disco 2 desde la barra C a la barra B
+
 Mover el disco 1 desde la barra A a la barra B
+
 
 ### Idea del algoritmo:
 
