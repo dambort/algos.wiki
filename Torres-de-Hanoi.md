@@ -13,8 +13,6 @@ B
 C
 
 
-
-
 Salida:
 
 Mover el disco 1 desde la barra A a la barra B
@@ -30,7 +28,6 @@ Mover el disco 1 desde la barra C a la barra A
 Mover el disco 2 desde la barra C a la barra B
 
 Mover el disco 1 desde la barra A a la barra B
-
 
 ### Idea del algoritmo:
 
