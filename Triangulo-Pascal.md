@@ -13,6 +13,7 @@ En Matemáticas, el Triangulo de Pascal es una representación de los coeficient
 * 1-4-6-4-1
 ### Idea del algoritmo:
 Se empleara el uso de matrices, y representaremos al triangulo usando la primera columna de la matriz y su diagonal principal como los bordes del triangulo, hecho esto se empezara a realizar la suma de los dos numeros superiores y su resultado se guardara en la posición actual de donde se encuentra la matriz es decir: matriz[i][j]= matriz[i-1][j-1] + matriz[i-1][j].
+
 [Triangulo Pascal](https://es.wikipedia.org/wiki/Tri%C3%A1ngulo_de_Pascal#/media/Archivo:PascalTriangleAnimated2.gif)
 
 ### Código
