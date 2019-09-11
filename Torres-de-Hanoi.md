@@ -9,9 +9,7 @@ Entrada:
 A
 
 B
-
 C
-
 
 Salida:
 
