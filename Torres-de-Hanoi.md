@@ -35,11 +35,11 @@ Caso base: si la torre está formada por un solo disco, es decir, n=1. Se mueve 
 En cualquier otro caso, la tarea puede dividirse en dos partes:
 1. Se deben mover n-1 discos desde la posición de origen a la barra auxiliar.
 
-`torresHanoi(n-1, origen, auxiliar, destino);`
+   `torresHanoi(n-1, origen, auxiliar, destino);`
 
 2. Se deben mover n-1 discos desde la posición auxiliar a la barra de destino.
 
-`torresHanoi(n-1, auxiliar, destino, origen);`
+   `torresHanoi(n-1, auxiliar, destino, origen);`
 
 
 ### Código:
