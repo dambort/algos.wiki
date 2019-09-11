@@ -2,7 +2,7 @@
 Escriba los pasos necesarios para ganar el juego llamado "Torres de Hanoi" siendo n el número de discos.
 
 ### Ejemplos:
-Entrada:
+Entrada
 3
 A
 B
