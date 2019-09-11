@@ -18,18 +18,13 @@ Mover el disco 2 desde la barra C a la barra B
 Mover el disco 1 desde la barra A a la barra B
 
 ### Idea del algoritmo:
-1. Se crea un arreglo de tipo booleano de tamaño n+1.
-2. Empezando por el número 2, se “tachan” todas las posiciones que sean múltiplos de 2.
-2. Esto se realiza asignando el valor 0 a dichas posiciones.
-3. Luego, partiendo de la siguiente posición (p) que no tenga asignado valor 0, se 
-“tachan” todas las posiciones que sean múltiplos de p. Este paso se realiza mientras 
-𝑝≤n.
+
 
 ### Código:
-Disponible en 
+Disponible en [Torres de Hanoi](https://github.com/dambort/algos/blob/master/torres-de-hanoi.cpp)
 
 ### Ejemplo de uso:
-Disponible en 
+Disponible en [ejemplo Torres de Hanoi](https://github.com/dambort/algos/blob/master/demo-torres-de-hanoi.cpp)
 
 ### Explicación animada:
 En el artículo de GeeksforGeeks: [Program for Tower of Hanoi](https://www.geeksforgeeks.org/c-program-for-tower-of-hanoi/)
