@@ -35,7 +35,7 @@ Disponible en
 En el artículo de GeeksforGeeks: [Program for Tower of Hanoi](https://www.geeksforgeeks.org/c-program-for-tower-of-hanoi/)
 
 ### Complejidad: 
-La complejidad de la solución recursiva de las Torres de Hanoi es de 2^(n-1).
+La complejidad de la solución recursiva de las Torres de Hanoi es de 2<sup>(n-1)</sup>.
 
 ### Problemas en sitios jueces:
 omegaUp: [Torres De Hanoi](https://omegaup.com/arena/problem/TDH#problems)
