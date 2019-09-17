@@ -19,7 +19,7 @@ Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blo
 ### Ejemplo de uso
 Disponible en [sumatoria con formula](https://github.com/dambort/algos/blob/master/demo-sumatoria-con-formula.cpp)
 
-**Complejidad:** O(n)
+**Complejidad:**
 
 ### En Ideone
 -
