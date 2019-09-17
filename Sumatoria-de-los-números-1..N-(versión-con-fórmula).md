@@ -30,4 +30,4 @@ Disponible en [sumatoria con formula](https://github.com/dambort/algos/blob/mast
 Colaborador autor del artículo: 
 
 * https://es.wikipedia.org/wiki/1_%2B_2_%2B_3_%2B_4_%2B_%E2%8B%AF
-* https://es.wikipedia.org/wiki/Serie_divergente
+* https://es.wikipedia.org/wiki/N%C3%BAmero_triangular
