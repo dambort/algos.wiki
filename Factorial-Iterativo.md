@@ -8,9 +8,9 @@
 3. Si n = 15, Salida: 1307674368000
 
 ### Idea del algoritmo:
-*se crea en una variable auxiliar a la que se asigna el valor del caso base, 0 factorial (0! = 1)
-*luego en un bucle que va de i a n, con i=1, se le va calculando aux= (aux)*i *[n! = (n-1)! * n]*
-*luego a n se le asigna el valor de aux y se retorna. 
+* se crea en una variable auxiliar a la que se asigna el valor del caso base, 0 factorial **(0! = 1)**
+* luego en un bucle que va de **i** a **n**, con i=1, se le va calculando aux= (aux)*i , **[n! = (n-1)! * n]**
+* por ultimo a **n** se le asigna el valor de aux y se retorna. 
 		
 ### Código
 Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/factorial-iterativo.cpp)
