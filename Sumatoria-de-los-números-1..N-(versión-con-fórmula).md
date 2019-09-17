@@ -14,7 +14,7 @@ Salida: 125250
 T = n*(n+1) / 2
 
 ### Código
-Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/busqueda-lineal.cpp), [Sumatoria con formula](https://github.com/dambort/algos/blob/master/sumatoria-con-formula.cpp)
+Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos), [Sumatoria con formula](https://github.com/dambort/algos/blob/master/sumatoria-con-formula.cpp)
 
 ### Ejemplo de uso
 Disponible en [sumatoria con formula](https://github.com/dambort/algos/blob/master/demo-sumatoria-con-formula.cpp)
