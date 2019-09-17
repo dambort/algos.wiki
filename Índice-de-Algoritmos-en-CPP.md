@@ -13,8 +13,8 @@ _Lista en proceso de creación, organización, ampliación, etc...!_
 
 ### Tema: Estructuras de control repetitivas
 * Mayor de N elementos, leídos por teclado
-* Sumatoria de los números 1..N (versión iterativa)
-* Sumatoria de los números 1..N (versión con fórmula)
+* Sumatoria de los números 1..N ([versión iterativa](https://github.com/dambort/algos/wiki/Sumatoria-de-los-n%C3%BAmeros-1..N-(versi%C3%B3n-iterativa)))
+* Sumatoria de los números 1..N ([versión con fórmula](https://github.com/dambort/algos/wiki/Sumatoria-de-los-números-1..N-(versión-con-fórmula)))
 
 ### Tema: Números enteros
 * Determinar si un número entero es capícua ([iterativo](https://github.com/dambort/algos/wiki/Capic%C3%BAas-Iterativo) y [recursivo](https://github.com/dambort/algos/wiki/Capicúas-Recursivo))
