@@ -8,10 +8,9 @@
 3. Si n = 15, Salida: 1307674368000
 
 ### Idea del algoritmo:
-se almacena en una variable auxiliar 
-
-a aux se le asigna el factorial ya calculado (aux) multiplicado por n (valor de i)
-		aux= (aux)*i; // [n! = (n-1)! * n]
+*se crea en una variable auxiliar a la que se asigna el valor del caso base, 0 factorial (0! = 1)
+luego en un bucle que va de i a n, con i=1, se le va calculando aux= (aux)*i; // [n! = (n-1)! * n]
+		
 
 ### Código
 Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/factorial-iterativo.cpp)
