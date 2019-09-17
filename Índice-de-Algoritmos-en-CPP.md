@@ -42,7 +42,7 @@ Raíz Cuadrada.
 * Ordenamiento Quicksort
 
 ### Matrices
-* Multiplicación de Matrices
+* Multiplicación de Matrices (Yaco)
 
 
 ### Recursión:
