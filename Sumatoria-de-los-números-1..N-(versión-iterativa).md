@@ -9,13 +9,13 @@ Salida: 125250
 
 ### Idea del algoritmo:
 
-* El algoritmo calcula la sumatoria desde 1 hasta **n** 
+* El algoritmo calcula la sumatoria desde 1 hasta **n** utilizando un bucle for y sumando en una variable auxiliar todos los valores que i valla tomando.
 
 ### Código
-Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos), [Sumatoria con formula](https://github.com/dambort/algos/blob/master/sumatoria-con-iterativa.cpp)
+Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos), [Sumatoria con formula](https://github.com/dambort/algos/blob/master/sumatoria-iterativa.cpp)
 
 ### Ejemplo de uso
-Disponible en [sumatoria con formula](https://github.com/dambort/algos/blob/master/demo-sumatoria-con-iterativa.cpp)
+Disponible en [sumatoria con formula](https://github.com/dambort/algos/blob/master/demo-sumatoria-iterativa.cpp)
 
 **Complejidad:**
 
