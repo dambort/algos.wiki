@@ -1,8 +1,7 @@
 ### Problema: Dados 2 números enteros, determinar si estos son amigos.
 
 **Ejemplos:**
-1. Si N1 = 20  
-      N2 = 40  
+1. Si N1 = 20; N2 = 40;  
 Salida: Los numeros 20 y 40 no son amigos  
 
 2. Si N1 = 220  
