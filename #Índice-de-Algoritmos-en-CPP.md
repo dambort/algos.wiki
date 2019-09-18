@@ -24,7 +24,7 @@ _Lista en proceso de creación, organización, ampliación, etc...!_
 * [Conversión de decimal a binario, octal, hexa y viceversa](https://github.com/dambort/algos/wiki/Conversi%C3%B3n-de-Bases).
 * Factorial ([iterativo](https://github.com/dambort/algos/wiki/Factorial-Iterativo) y [recursivo](https://github.com/dambort/algos/wiki/Factorial-Recursivo))
 * Fibonacci ([iterativo](https://github.com/dambort/algos/wiki/Fibonacci-Iterativo) y [recursivo](https://github.com/dambort/algos/wiki/Fibonacci-Recursivo))
-* [Fibonacci por fórmula](https://github.com/dambort/algos/wiki/Fibonacci-por-F%C3%B3rmula)
+* Fibonacci [por fórmula](https://github.com/dambort/algos/wiki/Fibonacci-por-F%C3%B3rmula)
 * Potencia de base y exponente entero (iterativo y recursivo)
 * [Triángulo de Pascal.](https://github.com/dambort/algos/wiki/Triangulo-Pascal) (Yaco)
 
