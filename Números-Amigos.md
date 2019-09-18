@@ -4,8 +4,7 @@
 1. Si N1 = 20; N2 = 40;  
 Salida: Los numeros 20 y 40 no son amigos  
 
-2. Si N1 = 220  
-      N2 = 284  
+2. Si N1 = 220; N2 = 284  
 Salida: Los numeros 220 y 284 son amigos  
 
 ### Idea del algoritmo:
