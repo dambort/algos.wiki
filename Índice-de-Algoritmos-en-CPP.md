@@ -23,10 +23,10 @@ _Lista en proceso de creación, organización, ampliación, etc...!_
 * Determinar si dos números son amigos.
 * Conversión de decimal a binario, octal, hexa y viceversa (Gonzalo)
 * Factorial ([iterativo](https://github.com/dambort/algos/wiki/Factorial-Iterativo) y [recursivo](https://github.com/dambort/algos/wiki/Factorial-Recursivo))
-* Fibonacci (iterativo y recursivo)
+* Fibonacci ([iterativo](https://github.com/dambort/algos/wiki/Fibonacci-Iterativo) y [recursivo](https://github.com/dambort/algos/wiki/Fibonacci-Recursivo))
 * Fibonacci por fórmula ?
 * Potencia de base y exponente entero (iterativo y recursivo)
-* Triángulo de Pascal. (Yaco)
+* [Triángulo de Pascal.](https://github.com/dambort/algos/wiki/Triangulo-Pascal) (Yaco)
 
 Raíz Cuadrada.
 
@@ -46,7 +46,7 @@ Raíz Cuadrada.
 
 
 ### Recursión:
-* Torres de Hanoi
+* [Torres de Hanoi](https://github.com/dambort/algos/wiki/Torres-de-Hanoi)
 * Potencia de base y exponente entero
 * Búsqueda Binaria en versión recursiva
 
