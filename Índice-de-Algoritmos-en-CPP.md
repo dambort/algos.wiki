@@ -9,7 +9,7 @@ _Lista en proceso de creación, organización, ampliación, etc...!_
 
 ### Tema: Estructuras de control condicionales
 * Mayor de 3 enteros.
-* Determinar si un año es bisiesto.
+* [Determinar si un año es bisiesto.](https://github.com/dambort/algos/wiki/A%C3%B1o-Bisiesto)
 
 ### Tema: Estructuras de control repetitivas
 * Mayor de N elementos, leídos por teclado
@@ -18,10 +18,10 @@ _Lista en proceso de creación, organización, ampliación, etc...!_
 
 ### Tema: Números enteros
 * Determinar si un número entero es capícua ([iterativo](https://github.com/dambort/algos/wiki/Capic%C3%BAas-Iterativo) y [recursivo](https://github.com/dambort/algos/wiki/Capicúas-Recursivo))
-* Determinar si un número entero es primo.    
+* Determinar si un número entero es primo ([Complejidad lineal](https://github.com/dambort/algos/wiki/Primo-Lineal) y [Complejidad √n](https://github.com/dambort/algos/wiki/Primo-Ra%C3%ADz-Cuadrada)).    
 * Determinar los números primos en un rango determinado por Criba de Eratóstenes. (Juan Pablo) 
 * Determinar si dos números son amigos.
-* Conversión de decimal a binario, octal, hexa y viceversa (Gonzalo)
+* [Conversión de decimal a binario, octal, hexa y viceversa](https://github.com/dambort/algos/wiki/Conversi%C3%B3n-de-Bases).
 * Factorial ([iterativo](https://github.com/dambort/algos/wiki/Factorial-Iterativo) y [recursivo](https://github.com/dambort/algos/wiki/Factorial-Recursivo))
 * Fibonacci ([iterativo](https://github.com/dambort/algos/wiki/Fibonacci-Iterativo) y [recursivo](https://github.com/dambort/algos/wiki/Fibonacci-Recursivo))
 * Fibonacci por fórmula ?
