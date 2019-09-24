@@ -48,5 +48,5 @@ Raíz Cuadrada.
 ### Recursión:
 * [Torres de Hanoi](https://github.com/dambort/algos/wiki/Torres-de-Hanoi)
 * Potencia de base y exponente entero
-* Búsqueda Binaria en versión recursiva
+* Búsqueda Binaria en versión recursiva(Gonzalo)
 
