@@ -20,7 +20,7 @@ _Lista en proceso de creación, organización, ampliación, etc...!_
 * Determinar si un número entero es capícua ([iterativo](https://github.com/dambort/algos/wiki/Capic%C3%BAas-Iterativo) y [recursivo](https://github.com/dambort/algos/wiki/Capicúas-Recursivo))
 * Determinar si un número entero es primo ([Complejidad lineal](https://github.com/dambort/algos/wiki/Primo-Lineal) y [Complejidad √n](https://github.com/dambort/algos/wiki/Primo-Ra%C3%ADz-Cuadrada)).    
 * Determinar los números primos en un rango determinado por [Criba de Eratóstenes](https://github.com/dambort/algos/wiki/Criba-de-Erat%C3%B3stenes). (Juan Pablo) 
-* Determinar si dos números son amigos.
+* [Determinar si dos números son amigos](https://github.com/dambort/algos/wiki/N%C3%BAmeros-Amigos).
 * [Conversión de decimal a binario, octal, hexa y viceversa](https://github.com/dambort/algos/wiki/Conversi%C3%B3n-de-Bases).
 * Factorial ([iterativo](https://github.com/dambort/algos/wiki/Factorial-Iterativo) y [recursivo](https://github.com/dambort/algos/wiki/Factorial-Recursivo))
 * Fibonacci ([iterativo](https://github.com/dambort/algos/wiki/Fibonacci-Iterativo) y [recursivo](https://github.com/dambort/algos/wiki/Fibonacci-Recursivo))
