@@ -10,7 +10,7 @@
 4.Si n = 45. Salida = El termino 16 de la sucesión es: 1134903170.
 
 ### Idea del algoritmo:
-La sucesión de Fibonacci es una sucesión infinita de números naturales que tiene la particularidad de aparecer frecuentemente en la naturaleza. Para obtener un determinado termino de la sucesión se deben sumar los 2 términos inmediatamente anteriores a este. Dado un n que indicara la posición que queremos averiguar, determinaremos los términos de la sucesión hasta llegar al *n-esimo*. Para ello utilizaremos recursión, averiguando remisivamente los términos *n-2* y *n-1* hasta llegar a los casos bases [*n0*=0 y *n1*=1].
+La sucesión de Fibonacci es una sucesión infinita de números naturales que tiene la particularidad de aparecer frecuentemente en la naturaleza. Para obtener un determinado termino de la sucesión se deben sumar los 2 términos inmediatamente anteriores a este. Dado un n que indicara la posición que queremos averiguar, determinaremos los términos de la sucesión hasta llegar al **n-esimo**. Para ello utilizaremos recursión, averiguando remisivamente los términos **n-2** y **n-1** hasta llegar a los casos bases [**n0**=0 y **n1**=1].
 
 ### Código
 Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/fibonacci-recursivo.cpp)
