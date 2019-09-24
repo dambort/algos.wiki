@@ -27,7 +27,7 @@ Disponible en [ejemplo conversión de bases](https://github.com/dambort/algos/bl
 ### En Ideone
 -
 
-### Problemas en sitios jueces que se pueden resolver con búsqueda lineal de un elemento en un vector.
+### Problemas en sitios jueces que se pueden resolver con conversión de bases.
 - 
 
 Colaborador autor del artículo: 
