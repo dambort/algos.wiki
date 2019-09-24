@@ -30,7 +30,7 @@ Disponible en [fibonacci iterativo](https://github.com/dambort/algos/blob/master
 ### En Ideone
 -
 
-### Problemas en sitios jueces que se pueden resolver con búsqueda lineal de un elemento en un vector.
+### Problemas en sitios jueces que se pueden resolver con fibonacci.
 - 
 
 Colaborador autor del artículo: 
