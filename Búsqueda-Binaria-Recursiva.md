@@ -2,8 +2,8 @@
 Dado un arreglo de números reales ordenado y un número real, escriba una función que retorne -1 si el número buscado no se encuentra en el arreglo o, en caso contrario, la posición del arreglo en la que se encuentra.
 
 ### Ejemplos:
-Entrada: 
-
+Entrada: tam=5, arr[]={1,2,3,4,5}, n=2 Salida: El elemento buscado se encuentra en la posicion 1.
+Entrada: tam=5, arr[]={1,2,3,4,5}, n=0 Salida: El elemento buscado no se encuentra en el arreglo.
 
 ### Idea del algoritmo:
 1. Se evalúa si la posición más a la izquierda (izq) es mayor a la de más a la derecha (der), si:
