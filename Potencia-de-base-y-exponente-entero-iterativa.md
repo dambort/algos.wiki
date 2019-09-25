@@ -5,21 +5,16 @@
 1. Si a = 2; n = 3;
 * Salida: 8
 
-2. Si V[ ] = {1, 2, 5, 3, 8, 7, 10}
-        x = 9; 
-Salida: -1
-El elemento x no está presente en V[ ]
+2. Si a = 5; n = 5;
+* Salida: 3125
 
 ### Idea del algoritmo:
-Se recorre el vector desde el elemento de la izquierda de V[ ] hacia la derecha, comparando cada elemento con x
-Si se lo encuentra se retorna la posición de x}
-Si se llega al final del vector y no se lo encontró, se retorna -1, como valor que indica que x no se encuentra en el vector.
+Teniendo como dato la base de la potencia y su exponente, realizaremos el producto de ella una cantidad n de veces. 
 
 ### Código
-Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/busqueda-lineal.cpp)
+Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/potenciaEntera-iterativo.cpp)
 
 ### Ejemplo de uso
-Disponible en [ejemplo búsqueda lineal](https://github.com/dambort/algos/blob/master/demo-busqueda-lineal.cpp)
+Disponible en [ejemplo potencia entera](https://github.com/dambort/algos/blob/master/demo-potenciaEntera-iterativo.cpp)
 
 **Complejidad:** O(n)
-***
