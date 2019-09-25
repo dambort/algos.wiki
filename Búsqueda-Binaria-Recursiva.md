@@ -26,7 +26,9 @@ Disponible en [ejemplo Búsqueda Binaria Recursiva](https://github.com/dambort/a
 Disponible en [Búsqueda Binaria Recursiva](https://github.com/dambort/algos/blob/master/busqueda-binaria-recursiva.cpp).
 
 ### Explicación animada:
+Disponible en [Binary vs Linear Search](https://www.mathwarehouse.com/programming/gifs/binary-vs-linear-search.php).
 
 ### Complejidad: 
+La complejidad es del orden O(log n).
 
 ### Problemas en sitios jueces:
