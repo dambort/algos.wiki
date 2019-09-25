@@ -1,6 +1,7 @@
 ### Problema: Dado un numero base a y un exponente n, se desea elevar la base a la n-esima potencia.
 
 **Ejemplos:**
+
 1.Si 
 * a = 2;
 * n = 3;
