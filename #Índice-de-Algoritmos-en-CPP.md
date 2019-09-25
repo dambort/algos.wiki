@@ -38,7 +38,7 @@ Raíz Cuadrada.
 * Ordenamiento Selección (Fer)
 * Ordenamiento Inserción (Fer)
 * Ordenamiento Intercambio
-* Ordenamiento Mergesort (Fer)
+* Ordenamiento Mergesort (Juan)
 * Ordenamiento Quicksort
 
 ### Matrices
