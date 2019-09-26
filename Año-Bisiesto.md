@@ -30,4 +30,5 @@ Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blo
 * Wikipedia: [Año Bisiesto](https://es.wikipedia.org/wiki/A%C3%B1o_bisiesto)
 
 **Colaborador autor del artículo:** _Ignacio Yaconángelo_
+
 **Fecha última modificación:** 26 de setiembre de 2019
