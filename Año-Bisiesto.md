@@ -20,10 +20,11 @@ Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blo
 ### Ejemplo de uso:
  Disponible en [Ejemplo Año Bisiesto](https://github.com/dambort/algos/blob/master/demo-a%C3%B1obisiesto.cpp)
 
-**Complejidad:** O(n)
+**Complejidad:** O(1)
 
-### Problemas en sitios jueces:
+### Problemas relacionados con años bisiestos en sitios jueces:
 - OmegaUp: [Problema OmegaUp](https://omegaup.com/arena/problem/1-Bisiesto#problems)
 
 Colaborador autor del artículo: 
 * Wikipedia: [Año Bisiesto](https://es.wikipedia.org/wiki/A%C3%B1o_bisiesto)
+* URI Online Judge: [Leap Year or Not Leap Year and …] (https://www.urionlinejudge.com.br/judge/es/problems/view/1279)
