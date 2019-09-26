@@ -20,7 +20,7 @@ Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blo
 ### Ejemplo de uso:
  Disponible en [Ejemplo Año Bisiesto](https://github.com/dambort/algos/blob/master/demo-a%C3%B1obisiesto.cpp)
 
-**Complejidad:** O(1)
+### Complejidad: O(1)
 
 ### Problemas relacionados con años bisiestos en sitios jueces:
 - OmegaUp: [Problema "Bisiesto"](https://omegaup.com/arena/problem/1-Bisiesto#problems)
@@ -30,3 +30,4 @@ Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blo
 * Wikipedia: [Año Bisiesto](https://es.wikipedia.org/wiki/A%C3%B1o_bisiesto)
 
 **Colaborador autor del artículo:** _Ignacio Yaconángelo_
+**Fecha última modificación:** 26 de setiembre de 2019
