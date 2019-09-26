@@ -24,7 +24,7 @@ Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blo
 ### Ejemplo de uso
 Disponible en [ejemplo búsqueda lineal](https://github.com/dambort/algos/blob/master/demo-busqueda-lineal.cpp)
 
-**Complejidad:** O(n)
+### Complejidad: O(N)
 
 ### En Ideone
 Ver código y ejecución en línea en [Búsqueda Lineal en Ideone](https://ideone.com/mAybUZ)
@@ -32,6 +32,9 @@ Ver código y ejecución en línea en [Búsqueda Lineal en Ideone](https://ideon
 ### Problemas en sitios jueces que se pueden resolver con búsqueda lineal de un elemento en un vector.
 - 
 
-Colaborador autor del artículo: 
-
+### Recursos Relacionados con Búsqueda Binaria
 https://es.wikipedia.org/wiki/B%C3%BAsqueda_binaria
+
+**Colaborador autor del artículo:** Daniel Ambort
+
+**Fecha última modificación:** 26 de setiembre de 2019
