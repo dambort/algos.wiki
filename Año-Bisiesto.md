@@ -25,6 +25,6 @@ Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blo
 ### Problemas relacionados con años bisiestos en sitios jueces:
 - OmegaUp: [Problema OmegaUp](https://omegaup.com/arena/problem/1-Bisiesto#problems)
 
-Colaborador autor del artículo: 
+Colaborador autor del artículo: _Ignacio Yaconángelo_
 * Wikipedia: [Año Bisiesto](https://es.wikipedia.org/wiki/A%C3%B1o_bisiesto)
 * URI Online Judge: [Leap Year or Not Leap Year and …] (https://www.urionlinejudge.com.br/judge/es/problems/view/1279)
