@@ -10,7 +10,7 @@ Año que contiene 366 días en vez de 365, el suceso ocurre cada 4 años, este d
    Salida : El Año no es Bisiesto.
 
 ### Idea del algoritmo: 
-Hay que tener en cuenta que para que un año sea bisiesto, este tiene que ser divisible por 4, excepto el ultimo dígito de cada siglo (divisible por 100), a excepción que el año sea divisible por 400.
+Hay que tener en cuenta que para que un año sea bisiesto, este tiene que ser divisible por 4, excepto el ultimo año de cada siglo (divisible por 100), a menos que además sea divisible por 400.
 
 
 ### Código: 
