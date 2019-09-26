@@ -14,7 +14,7 @@ Hay que tener en cuenta que para que un año sea bisiesto, este tiene que ser di
 
 
 ### Código: 
-Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/busqueda-lineal.cpp)
+Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/a%C3%B1obisiesto.cpp)
 
 
 ### Ejemplo de uso:
