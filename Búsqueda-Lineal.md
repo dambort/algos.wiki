@@ -28,7 +28,8 @@ Disponible en [ejemplo búsqueda lineal](https://github.com/dambort/algos/blob/m
 Ver código y ejecución en línea en [Búsqueda Lineal en Ideone](https://ideone.com/mAybUZ)
 
 ### Problemas en sitios jueces que se pueden resolver con búsqueda lineal de un elemento en un vector.
-- 
+- [URI Online Judge - "El más alto y su posición"] (https://www.urionlinejudge.com.br/judge/es/problems/view/1080)
+Obs.: Aunque no es necesario usar un vector, se puede resolver fácilmente empleando uno, y la búsqueda lineal.
 
-Colaborador autor del artículo: Daniel Ambort
+### Colaborador autor del artículo: Daniel Ambort
 
