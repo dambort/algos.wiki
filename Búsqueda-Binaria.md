@@ -14,22 +14,20 @@ Salida: -1
 El elemento x no está presente en V[ ]
 
 ### Idea del algoritmo:
-Se recorre el vector desde el elemento de la izquierda de V[ ] hacia la derecha, comparando cada elemento con x
-Si se lo encuentra se retorna la posición de x}
-Si se llega al final del vector y no se lo encontró, se retorna -1, como valor que indica que x no se encuentra en el vector.
+
 
 ### Código
-Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/busqueda-lineal.cpp)
+Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/busqueda-binaria.cpp)
 
 ### Ejemplo de uso
-Disponible en [ejemplo búsqueda lineal](https://github.com/dambort/algos/blob/master/demo-busqueda-lineal.cpp)
+Disponible en [ejemplo búsqueda lineal](https://github.com/dambort/algos/blob/master/demo-busqueda-binaria.cpp)
 
-### Complejidad: O(N)
+### Complejidad: O(log N)
 
 ### En Ideone
-Ver código y ejecución en línea en [Búsqueda Lineal en Ideone](https://ideone.com/mAybUZ)
+Ver código y ejecución en línea en [Búsqueda Binaria en Ideone]( )
 
-### Problemas en sitios jueces que se pueden resolver con búsqueda lineal de un elemento en un vector.
+### Problemas en sitios jueces que se pueden resolver con búsqueda binaria de un elemento en un vector.
 - 
 
 ### Recursos Relacionados con Búsqueda Binaria
