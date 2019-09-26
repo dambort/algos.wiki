@@ -20,12 +20,12 @@ Sabiendo que el vector está ordenado (por ejemplo en forma creciente), se compa
 Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/busqueda-binaria.cpp)
 
 ### Ejemplo de uso
-Disponible en [ejemplo búsqueda lineal](https://github.com/dambort/algos/blob/master/demo-busqueda-binaria.cpp)
+Disponible en [ejemplo búsqueda binaria](https://github.com/dambort/algos/blob/master/demo-busqueda-binaria.cpp)
 
 ### Complejidad: O(log N)
 
 ### En Ideone
-Ver código y ejecución en línea en [Búsqueda Binaria en Ideone]( )
+Ver código y ejecución en línea en [Búsqueda Binaria en Ideone]( http://www.ideone.com/RaoOoC )
 
 ### Problemas en sitios jueces que se pueden resolver con búsqueda binaria de un elemento en un vector.
 - [URI Online Judge - "Dónde está la canica"] (https://www.urionlinejudge.com.br/judge/es/problems/view/1025)
