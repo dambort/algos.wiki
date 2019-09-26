@@ -12,6 +12,10 @@ _Lista en proceso de creación, organización, ampliación, etc...!_
 * [Determinar si un año es bisiesto.](https://github.com/dambort/algos/wiki/A%C3%B1o-Bisiesto)
 
 ### Tema: Estructuras de control repetitivas
+* Mínimo Común Múltiplo (versión iterativa)
+* Mínimo Común Múltiplo (versión recursiva)
+* Máximo Común Divisor (versión iterativa)
+* Máximo Común Divisor (versión recursiva)
 * Mayor de N elementos, leídos por teclado
 * Sumatoria de los números 1..N ([versión iterativa](https://github.com/dambort/algos/wiki/Sumatoria-de-los-n%C3%BAmeros-1..N-(versi%C3%B3n-iterativa)))
 * Sumatoria de los números 1..N ([versión con fórmula](https://github.com/dambort/algos/wiki/Sumatoria-de-los-números-1..N-(versión-con-fórmula)))
