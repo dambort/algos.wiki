@@ -1,5 +1,3 @@
-(artículo en construcción)
-
 ### Problema: dado un vector V de n elementos ordenado, escriba una función para buscar un elemento dado x en el vector V.
 
 **Ejemplos:**
