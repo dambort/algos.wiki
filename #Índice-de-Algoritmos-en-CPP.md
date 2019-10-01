@@ -35,7 +35,7 @@ _Lista en proceso de creación, organización, ampliación, etc...!_
 Raíz Cuadrada.
 
 ### Operaciones sobre Vectores
-* [Búsqueda Secuencial](https://github.com/dambort/algos/wiki/B%C3%BAsqueda-Lineal)
+* [Búsqueda Secuencial o Lineal](https://github.com/dambort/algos/wiki/B%C3%BAsqueda-Lineal)
 * [Búsqueda Binaria](https://github.com/dambort/algos/wiki/B%C3%BAsqueda-Binaria) (en construcción)
 * Merge de dos vectores (Fer)
 * Ordenamiento Burbuja (Fer)
@@ -52,5 +52,5 @@ Raíz Cuadrada.
 ### Recursión:
 * [Torres de Hanoi](https://github.com/dambort/algos/wiki/Torres-de-Hanoi)
 * Potencia de base y exponente entero.
-* Búsqueda Binaria en versión recursiva.
+* [Búsqueda Binaria en versión recursiva](https://github.com/dambort/algos/wiki/B%C3%BAsqueda-Binaria-Recursiva).
 
