@@ -1,8 +1,11 @@
 ### Problema: Dada 2 matrices, realice un algoritmo que resuelva el producto de ambas matrices, teniendo en cuenta la propiedad para poder realizar el producto.
 
 **Ejemplos:**
-1. Si Fila1 = 3, Columna1 = 2, Fila2 = 3, Columna2 = 4.
+1. Si Fila1 = 3, Columna1 = 2, Fila2 = 3, Columna2 = 4. 
+* _Columna1 != Fila2_
+
 Salida: "Las matrices no cumplen con los requisitos para realizar el producto."
+
 2. Si Fila1 = 4, Columna1 = 2, Fila2 = 2, Columna2 = 3. Se ingresan los valores de las 2 matrices:
 
 **Matriz1:**
