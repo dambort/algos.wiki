@@ -15,6 +15,9 @@ Salida: El numero en base 8 es: 52
 
 ### Idea del algoritmo:
 
+* Para pasar de base 10 a otra hay que dividir el numero por la base y concatenando los restos de derecha a izquierda.
+* Para pasar de una base a base 10 hay que multiplicar de derecha a izquierda el numero por la base elevada a la "posición" del numero comenzando desde 0.
+* Para pasar de una base a otro hay que pasar de la base de entrada a base 10 y luego de base 10 a la base de salida  
 
 ### Código
 Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/busqueda-lineal.cpp), [Conversión de Bases](https://github.com/dambort/algos/blob/master/conversion-de-bases.cpp)
