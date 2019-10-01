@@ -30,7 +30,7 @@ Se dan las filas y columnas de las 2 matrices a operar, se debe cumplir la propi
 Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/ProductoMatrices.cpp)
 
 ### Ejemplo de uso
-Disponible en [ejemplo producto matrices]
+Disponible en [ejemplo producto matrices](https://github.com/dambort/algos/blob/master/demo-ProductoMatrices.cpp)
 
 **Complejidad:**
 
