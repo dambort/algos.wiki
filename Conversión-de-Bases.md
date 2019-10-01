@@ -19,7 +19,7 @@ Salida: El numero en base 8 es: 52
 * Para pasar de una base a base 10 hay que multiplicar de derecha a izquierda el numero por la base elevada a la "posición" del numero comenzando desde 0.
 * Para pasar de una base a otro hay que pasar de la base de entrada a base 10 y luego de base 10 a la base de salida  
 
-La función **_"convertir_base()"_** recibe como parámetros un numero, una base de entrada y una base de salida, dependiendo de la base de entrada y salida llama a la función **_"base_a_decimal()"_** o **_"decimal_a_base"_** para realizar la conversión.
+La función **_"convertir_base()"_** recibe como parámetros un numero, una base de entrada y una base de salida, dependiendo de la base de entrada y salida llama a la función **_"base_a_decimal()"_** o **_"decimal_a_base()"_** para realizar la conversión.
 
 ### Código
 Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/busqueda-lineal.cpp), [Conversión de Bases](https://github.com/dambort/algos/blob/master/conversion-de-bases.cpp)
