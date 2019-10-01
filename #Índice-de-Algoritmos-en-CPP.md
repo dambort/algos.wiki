@@ -30,7 +30,7 @@ _Lista en proceso de creación, organización, ampliación, etc...!_
 * Fibonacci ([iterativo](https://github.com/dambort/algos/wiki/Fibonacci-Iterativo) y [recursivo](https://github.com/dambort/algos/wiki/Fibonacci-Recursivo))
 * Fibonacci [por fórmula](https://github.com/dambort/algos/wiki/Fibonacci-por-F%C3%B3rmula)
 * Potencia de base y exponente entero (iterativo y recursivo)
-* [Triángulo de Pascal.](https://github.com/dambort/algos/wiki/Triangulo-Pascal) (Yaco)
+* [Triángulo de Pascal.](https://github.com/dambort/algos/wiki/Triangulo-Pascal)
 
 Raíz Cuadrada.
 
