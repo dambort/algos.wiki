@@ -1,16 +1,20 @@
-### Problema: dado un vector V de n elementos, escriba una función para buscar un elemento dado x en el vector V.
+### Problema: .Dada 2 matrices de distintos tamaños, realice un algoritmo que resuelva el producto de ambas matrices, teniendo en cuenta la propiedad para poder realizar el producto
 
 **Ejemplos:**
-1. Si V[ ] = {1, 2, 5, 3, 8, 7, 10}
-        x = 8;
-Salida: 4
-El elemento x está presente en la posición 4
+1. Si Fila1 = 3, Columna1 = 2, Fila2 = 3, Columna2 = 4.
+Salida: "Las matrices no cumplen con los requisitos para realizar el producto."
+2. Si Fila1 = 4, Columna1 = 2, Fila2 = 2, Columna2 = 3. Se ingresan los valores de las 2 matrices:
+Matriz1: 
+`1 1 
+1 1
+1 1
+1 1`
 
-2. Si V[ ] = {1, 2, 5, 3, 8, 7, 10}
-        x = 9;
-Salida: -1
-El elemento x no está presente en V[ ]
-
+Matriz2: 
+Salida:- 2 2 2
+       - 2 2 2
+       - 2 2 2
+       - 2 2 2 
 ### Idea del algoritmo:
 Se recorre el vector desde el elemento de la izquierda de V[ ] hacia la derecha, comparando cada elemento con x
 Si se lo encuentra se retorna la posición de x}
