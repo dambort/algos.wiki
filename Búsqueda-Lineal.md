@@ -1,4 +1,4 @@
-### Problema: .Dada 2 matrices de distintos tamaños, realice un algoritmo que resuelva el producto de ambas matrices, teniendo en cuenta la propiedad para poder realizar el producto
+### Problema: Dada 2 matrices, realice un algoritmo que resuelva el producto de ambas matrices, teniendo en cuenta la propiedad para poder realizar el producto.
 
 **Ejemplos:**
 1. Si Fila1 = 3, Columna1 = 2, Fila2 = 3, Columna2 = 4.
