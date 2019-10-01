@@ -27,7 +27,7 @@ Salida: "Las matrices no cumplen con los requisitos para realizar el producto."
 Se dan las filas y columnas de las 2 matrices a operar, se debe cumplir la propiedad que las columnas de la primera matriz tiene que ser igual a las filas de la segunda matriz, si cumple la condición se procede a crear el algoritmo para el producto, se tendrá que utilizar matrices dinámicas( arreglo de punteros en donde cada posición de ese arreglo contendrá otro arreglo de punteros) para las dos matrices y la matriz resultante que se genera por el producto de las 2.
 
 ### Código
-Disponible en [Enciclopedia Algoritmos C++]
+Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/ProductoMatrices.cpp)
 
 ### Ejemplo de uso
 Disponible en [ejemplo producto matrices]
