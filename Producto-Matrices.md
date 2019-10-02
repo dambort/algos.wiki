@@ -8,22 +8,22 @@ Salida: "Las matrices no cumplen con los requisitos para realizar el producto."
 
 2. Si Fila1 = 4, Columna1 = 2, Fila2 = 2, Columna2 = 3. Se ingresan los valores de las 2 matrices:
 
-**Matriz1:  
+**Matriz1:**  
     1  1   
-    1  1
-* 1  1
-* 1  1
-* 1  1
+    1  1  
+    1  1    
+    1  1    
 
-**Matriz2:**
-* 1  1  1
-* 1  1  1
+**Matriz2:**  
+    1  1  1  
+    1  1  1  
 
-**Salida:**
-* 2  2  2 
-* 2  2  2
-* 2  2  2
-* 2  2  2 
+**Salida:**  
+    2   2   2  
+    2   2   2  
+    2   2   2  
+    2   2   2  
+
 ### Idea del algoritmo:
 Se dan las filas y columnas de las 2 matrices a operar, se debe cumplir la propiedad que las columnas de la primera matriz tiene que ser igual a las filas de la segunda matriz, si cumple la condición se procede a crear el algoritmo para el producto, se tendrá que utilizar matrices dinámicas( arreglo de punteros en donde cada posición de ese arreglo contendrá otro arreglo de punteros) para las dos matrices y la matriz resultante que se genera por el producto de las 2.
 
