@@ -1,18 +1,13 @@
 ### Problema: dado un vector V de n elementos ordenado, escriba una función para buscar un elemento dado x en el vector V.
 
 **Ejemplos:**
-1. Si V[ ] = {1, 2, 5, 3, 8, 7, 10}
+1. Si V[ ] = {1, 2, 5, 3, 8, 7, 10} y x = 8;
 
-x = 8;
+Salida: 4, ya que el elemento x está presente en la posición 4
 
-Salida: 4
+2. Si V[ ] = {1, 2, 5, 3, 8, 7, 10} y x = 9; 
 
-El elemento x está presente en la posición 4
-
-2. Si V[ ] = {1, 2, 5, 3, 8, 7, 10}
-        x = 9; 
-Salida: -1
-El elemento x no está presente en V[ ]
+Salida: -1, ya que el elemento x no está presente en V[ ]
 
 ### Idea del algoritmo:
 Se recorre el vector desde el elemento de la izquierda de V[ ] hacia la derecha, comparando cada elemento con x
