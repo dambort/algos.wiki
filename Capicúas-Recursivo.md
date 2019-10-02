@@ -6,12 +6,14 @@
 2. Si num = 12322, Retorna: false; El número no es capicúa.
 
 ### Idea del algoritmo:
-* Se calcula la cantidad de dígitos del numero ingresado.
-* Se extrae el último dígito del número y se multiplica por la cantidad de dígitos.
-* Luego, de forma recursiva, se le suma el valor retornado por la misma función con el resto de dígitos como parámetros.
-* Cuando la función recibe como parámetro un número de un dígito retorna el mismo.
-* Se compara el número ingresado con el número generado (el reverso).
-* Se retorna un valor booleano dependiendo del resultado obtenido.
+* Si el numero ingresado es menor a 10 retorna **true**, todo numero de un dígito es capicúa.
+* Si no, se guarda el ultimo dígito del numero.
+* Se calcula y se guarda el primer dígito del numero.
+* Si el primer y ultimo dígito son el mismo se vuelve a llamar a la **_funcion capicua_rec()_** enviando como parámetro
+el numero ingresado sin el primer y ultimo dígito. 
+* En cambio si el primer y ultimo dígito no son iguales se retorna **false** y termina la función.
+
+Otra forma de saber si un numero es capicúa puede ser utilizando la función [reverso de un número] (https://github.com/dambort/algos/wiki/Reverso-de-un-N%C3%BAmero) y comparar su resultado con el número ingresado.
 
 ### Código
 Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/capicuas-recursivo.cpp)
