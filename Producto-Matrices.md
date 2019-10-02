@@ -8,7 +8,7 @@ Salida: "Las matrices no cumplen con los requisitos para realizar el producto."
 
 2. Si Fila1 = 4, Columna1 = 2, Fila2 = 2, Columna2 = 3. Se ingresan los valores de las 2 matrices:
 
-**Matriz1:**
+**Matriz1:  
     1  1   
     1  1
 * 1  1
