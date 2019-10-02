@@ -10,9 +10,8 @@
    Salida: -1, ya que el elemento x no está presente en V[ ]
 
 ### Idea del algoritmo:
-Se recorre el vector desde el elemento de la izquierda de V[ ] hacia la derecha, comparando cada elemento con x
-Si se lo encuentra se retorna la posición de x}
-Si se llega al final del vector y no se lo encontró, se retorna -1, como valor que indica que x no se encuentra en el vector.
+Se recorre el vector desde el elemento de la izquierda de V[ ] hacia la derecha, comparando cada elemento con x.
+Si se lo encuentra se retorna la posición de x. Si se llega al final del vector y no se lo encontró, se retorna -1, como valor que indica que x no se encuentra en el vector.
 
 ### Código
 Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/busqueda-lineal.cpp)
