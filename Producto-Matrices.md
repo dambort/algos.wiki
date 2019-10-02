@@ -33,7 +33,7 @@ Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blo
 ### Ejemplo de uso
 Disponible en [ejemplo producto matrices](https://github.com/dambort/algos/blob/master/demo-producto-matrices.cpp)
 
-**Complejidad:**
+**Complejidad:** O(N^3).
 
 
 ### Colaborador autor del artículo: Ignacio Yaconangelo
