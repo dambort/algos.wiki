@@ -5,9 +5,9 @@ Año que contiene 366 días en vez de 365, el suceso ocurre cada 4 años, este d
 
 **Ejemplos:**
 1. Entrada: Año = 2020.  
-   Salida : El Año es Bisiesto.
+   Salida : 1, indica que el Año es Bisiesto.
 2. Entrada: Año = 2019.  
-   Salida : El Año no es Bisiesto.
+   Salida : 0, indica que el Año no es Bisiesto.
 
 ### Idea del algoritmo: 
 Hay que tener en cuenta que para que un año sea bisiesto, este tiene que ser divisible por 4, excepto el ultimo año de cada siglo (divisible por 100) que no es bisiesto, a menos que además sea divisible por 400.
