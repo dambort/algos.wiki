@@ -4,9 +4,9 @@ Año que contiene 366 días en vez de 365, el suceso ocurre cada 4 años, este d
 ### Problema: Escriba una función que permita identificar si el año ingresado es o no Año Bisiesto.
 
 **Ejemplos:**
-1. Entrada: Año = 2020. 
+1. Entrada: Año = 2020.  
    Salida : El Año es Bisiesto.
-2. Entrada: Año = 2019.
+2. Entrada: Año = 2019.  
    Salida : El Año no es Bisiesto.
 
 ### Idea del algoritmo: 
