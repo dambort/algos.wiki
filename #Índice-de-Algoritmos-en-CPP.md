@@ -21,7 +21,7 @@ _Lista en proceso de creación, organización, ampliación, etc...!_
 * Sumatoria de los números 1..N ([versión con fórmula](https://github.com/dambort/algos/wiki/Sumatoria-de-los-números-1..N-(versión-con-fórmula)))
 
 ### Tema: Números enteros
-* Reverso de un número (recursivo). (gonzalo)
+* Reverso de un número ([recursivo](https://github.com/dambort/algos/wiki/Reverso-de-un-N%C3%BAmero)).
 * Determinar si un número entero es capícua ([iterativo](https://github.com/dambort/algos/wiki/Capic%C3%BAas-Iterativo) y [recursivo](https://github.com/dambort/algos/wiki/Capicúas-Recursivo))
 * Determinar si un número entero es primo ([Complejidad lineal](https://github.com/dambort/algos/wiki/Primo-Lineal) y [Complejidad √n](https://github.com/dambort/algos/wiki/Primo-Ra%C3%ADz-Cuadrada)).    
 * Determinar los números primos en un rango determinado por [Criba de Eratóstenes](https://github.com/dambort/algos/wiki/Criba-de-Erat%C3%B3stenes).
