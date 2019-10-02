@@ -13,6 +13,7 @@
 el numero ingresado sin el primer y ultimo dígito. 
 * En cambio si el primer y ultimo dígito no son iguales se retorna **false** y termina la función.
 
+
 Otra forma de saber si un numero es capicúa puede ser utilizando la función [reverso de un número] (https://github.com/dambort/algos/wiki/Reverso-de-un-N%C3%BAmero) y comparar su resultado con el número ingresado.
 
 ### Código
