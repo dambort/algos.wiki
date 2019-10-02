@@ -1,8 +1,7 @@
 ### Problema: dado un vector V de n elementos ordenado, escriba una función para buscar un elemento dado x en el vector V.
 
 **Ejemplos:**
-1. Si V[ ] = {1, 2, 5, 3, 8, 7, 10} y x = 8;
-
+1. Si V[ ] = {1, 2, 5, 3, 8, 7, 10} y x = 8;  
 Salida: 4, ya que el elemento x está presente en la posición 4
 
 2. Si V[ ] = {1, 2, 5, 3, 8, 7, 10} y x = 9; 
