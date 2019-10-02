@@ -2,8 +2,11 @@
 
 **Ejemplos:**
 1. Si V[ ] = {1, 2, 5, 3, 8, 7, 10}
-        x = 8;
+
+x = 8;
+
 Salida: 4
+
 El elemento x está presente en la posición 4
 
 2. Si V[ ] = {1, 2, 5, 3, 8, 7, 10}
