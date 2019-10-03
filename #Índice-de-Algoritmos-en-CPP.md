@@ -34,7 +34,7 @@ _Lista en proceso de creación, organización, ampliación, etc...!_
 * [Triángulo de Pascal.](https://github.com/dambort/algos/wiki/Triangulo-Pascal)
 
 Raíz Cuadrada.
-[Cálculo del número e](https://github.com/dambort/algos/wiki/C%C3%A1lculo-del-n%C3%BAmero-e)
+* [Cálculo del número e](https://github.com/dambort/algos/wiki/C%C3%A1lculo-del-n%C3%BAmero-e)(gonzalo)
 
 ### Operaciones sobre Vectores
 * [Búsqueda Secuencial o Lineal](https://github.com/dambort/algos/wiki/B%C3%BAsqueda-Lineal)
