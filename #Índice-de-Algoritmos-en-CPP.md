@@ -49,6 +49,8 @@ Raíz Cuadrada.
 
 ### Matrices
 * Multiplicación de Matrices.
+* Fila de suma máxima en una matriz
+* Columna de suma máxima en una matriz
 
 
 ### Recursión:
