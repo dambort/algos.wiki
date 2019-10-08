@@ -16,6 +16,6 @@ Consiste en recorrer el vector chequeando que el numero en esa posición este or
 Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/ordenamientoInsercion.cpp)
 
 ### Ejemplo de uso
-Disponible en [ejemplo ordenamiento seleccion](https://github.com/dambort/algos/blob/master/demo-ordenamientoInsercion.cpp)
+Disponible en [ejemplo ordenamiento insercion](https://github.com/dambort/algos/blob/master/demo-ordenamientoInsercion.cpp)
 
 ### Complejidad: O(N^2)
