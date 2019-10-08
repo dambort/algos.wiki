@@ -42,7 +42,7 @@ Raíz Cuadrada.
 * Merge de dos vectores (Fer)
 * Ordenamiento Burbuja
 * Ordenamiento Selección
-* Ordenamiento Inserción (Fer)
+* Ordenamiento Inserción
 * Ordenamiento Intercambio
 * Ordenamiento Mergesort (Juan)
 * Ordenamiento Quicksort
