@@ -39,7 +39,7 @@ Raíz Cuadrada.
 ### Operaciones sobre Vectores
 * [Búsqueda Secuencial o Lineal](https://github.com/dambort/algos/wiki/B%C3%BAsqueda-Lineal)
 * [Búsqueda Binaria](https://github.com/dambort/algos/wiki/B%C3%BAsqueda-Binaria) (en construcción)
-* Merge de dos vectores (Fer)
+* Merge de dos vectores
 * Ordenamiento Burbuja
 * Ordenamiento Selección
 * Ordenamiento Inserción
