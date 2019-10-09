@@ -7,6 +7,7 @@ Entrada: 1 -20 1998 0 42; Salida: -20 0 1 42 1998
 
 ### Idea del algoritmo:
 1.Se divide el arreglo en dos arreglos. Se repite este paso hasta que se obtienen arreglos de un solo elemento.
+
 2.Se hace merge de los arreglos resultantes, en el orden en el que se fueron obteniendo. Este paso se repite hasta obtener el arreglo inicial pero ordenado.
 
 ### Código:
