@@ -23,7 +23,7 @@ Disponible en [ejemplo factorial iterativo](https://github.com/dambort/algos/blo
 ### En Ideone
 -
 
-### Problemas en sitios jueces que se pueden resolver con búsqueda lineal de un elemento en un vector.
+### Problemas en sitios jueces que se pueden resolver con Factorial Iterativo.
 - [Factorial Sum](https://www.urionlinejudge.com.br/judge/es/problems/view/1161)
 
 Colaborador autor del artículo: 
