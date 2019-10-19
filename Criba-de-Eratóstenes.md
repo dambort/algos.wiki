@@ -30,3 +30,4 @@ La complejidad de la Criba de Eratóstenes: O(N * log(log N)), una complejidad m
 
 ### Problemas en sitios jueces:
 omegaUp: [Números Primos](https://omegaup.com/arena/problem/Numeros-primos#problems)
+spoj: [PRIME1 - Prime Generator](https://www.spoj.com/problems/PRIME1/)
