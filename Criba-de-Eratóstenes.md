@@ -29,5 +29,6 @@ En el artículo de Wikipedia: [Criba de Eratóstenes y Criba de Euler](https://e
 La complejidad de la Criba de Eratóstenes: O(N * log(log N)), una complejidad muy cercana -apenas superior- a la lineal.
 
 ### Problemas en sitios jueces:
-omegaUp: [Números Primos](https://omegaup.com/arena/problem/Numeros-primos#problems)
-spoj: [PRIME1 - Prime Generator](https://www.spoj.com/problems/PRIME1/)
+omegaUp: [Números Primos](https://omegaup.com/arena/problem/Numeros-primos#problems) 
+
+Spoj: [PRIME1 - Prime Generator](https://www.spoj.com/problems/PRIME1/)
