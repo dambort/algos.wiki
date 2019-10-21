@@ -19,3 +19,7 @@ Disponible en [primo lineal](https://github.com/dambort/algos/blob/master/demo-e
 
 **Complejidad:** O(n)
 
+### Problemas en sitios jueces:
+omegaUp: [Números Primos](https://omegaup.com/arena/problem/Numeros-primos#problems) 
+
+Spoj: [PRIME1 - Prime Generator](https://www.spoj.com/problems/PRIME1/)
