@@ -1,5 +1,3 @@
-## 1 no es primo, corregir
-
 ### Problema: Dado un número n, se desea averiguar si este es primo o no.
 
 **Ejemplos:**
@@ -21,3 +19,7 @@ Disponible en [primo raíz cuadrada](https://github.com/dambort/algos/blob/maste
 
 **Complejidad:** O(√n)
 
+### Problemas en sitios jueces:
+omegaUp: [Números Primos](https://omegaup.com/arena/problem/Numeros-primos#problems) 
+
+Spoj: [PRIME1 - Prime Generator](https://www.spoj.com/problems/PRIME1/)
