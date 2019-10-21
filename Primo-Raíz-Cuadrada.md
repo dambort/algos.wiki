@@ -1,3 +1,5 @@
+## 1 no es primo, corregir
+
 ### Problema: Dado un número n, se desea averiguar si este es primo o no.
 
 **Ejemplos:**
