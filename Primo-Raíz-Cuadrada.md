@@ -23,3 +23,5 @@ Disponible en [primo raíz cuadrada](https://github.com/dambort/algos/blob/maste
 omegaUp: [Números Primos](https://omegaup.com/arena/problem/Numeros-primos#problems) 
 
 Spoj: [PRIME1 - Prime Generator](https://www.spoj.com/problems/PRIME1/)
+
+Uri: [Prime Number](https://www.urionlinejudge.com.br/judge/es/problems/view/1165), [Super Primes: Engage!](https://www.urionlinejudge.com.br/judge/es/problems/view/2674)
