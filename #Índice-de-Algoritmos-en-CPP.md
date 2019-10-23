@@ -35,11 +35,12 @@ _Lista en proceso de creación, organización, ampliación, etc...!_
 
 Raíz Cuadrada.
 * [Cálculo del número e](https://github.com/dambort/algos/wiki/C%C3%A1lculo-del-n%C3%BAmero-e)(gonzalo)
+* [Aproximacion PI Gottfried Leibniz](https://github.com/dambort/algos/wiki/Aproximacion-PI-Gottfried-Leibniz)
 
 ### Operaciones sobre Vectores
 * [Búsqueda Secuencial o Lineal](https://github.com/dambort/algos/wiki/B%C3%BAsqueda-Lineal)
 * [Búsqueda Binaria](https://github.com/dambort/algos/wiki/B%C3%BAsqueda-Binaria) (en construcción)
-* Merge de dos vectores
+* [Merge de dos vectores](https://github.com/dambort/algos/wiki/Merge-de-2-vectores)
 * [Ordenamiento Burbuja](https://github.com/dambort/algos/wiki/Ordenamiento-Burbuja)
 * [Ordenamiento Selección](https://github.com/dambort/algos/wiki/Ordenamiento-Seleccion)
 * [Ordenamiento Inserción](https://github.com/dambort/algos/wiki/Ordenamiento-Inserci%C3%B3n)
@@ -47,10 +48,9 @@ Raíz Cuadrada.
 * [Ordenamiento Mergesort](https://github.com/dambort/algos/wiki/Merge-Sort)
 * [Ordenamiento Quicksort](https://github.com/dambort/algos/wiki/Ordenamiento-Quicksort)
 
-* [Merge de 2 vectores](https://github.com/dambort/algos/wiki/Merge-de-2-vectores)
 
 ### Matrices
-* Multiplicación de Matrices.
+* [Multiplicación de Matrices.](https://github.com/dambort/algos/wiki/Producto-Matrices)
 * Fila de suma máxima en una matriz
 * Columna de suma máxima en una matriz
 
