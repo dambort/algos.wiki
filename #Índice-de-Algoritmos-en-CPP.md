@@ -40,12 +40,14 @@ Raíz Cuadrada.
 * [Búsqueda Secuencial o Lineal](https://github.com/dambort/algos/wiki/B%C3%BAsqueda-Lineal)
 * [Búsqueda Binaria](https://github.com/dambort/algos/wiki/B%C3%BAsqueda-Binaria) (en construcción)
 * Merge de dos vectores
-* Ordenamiento Burbuja
-* Ordenamiento Selección
-* Ordenamiento Inserción
-* Ordenamiento Intercambio
-* Ordenamiento Mergesort (Juan)
-* Ordenamiento Quicksort
+* [Ordenamiento Burbuja](https://github.com/dambort/algos/wiki/Ordenamiento-Burbuja)
+* [Ordenamiento Selección](https://github.com/dambort/algos/wiki/Ordenamiento-Seleccion)
+* [Ordenamiento Inserción](https://github.com/dambort/algos/wiki/Ordenamiento-Inserci%C3%B3n)
+* [Ordenamiento Intercambio]()
+* [Ordenamiento Mergesort](https://github.com/dambort/algos/wiki/Merge-Sort)
+* [Ordenamiento Quicksort](https://github.com/dambort/algos/wiki/Ordenamiento-Quicksort)
+
+* [Merge de 2 vectores](https://github.com/dambort/algos/wiki/Merge-de-2-vectores)
 
 ### Matrices
 * Multiplicación de Matrices.
