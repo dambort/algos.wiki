@@ -1,3 +1,20 @@
+El número e es un número irracional famoso, y es uno de los números más importantes en matemáticas.
+Se lo suele llamar el número de Euler por Leonhard Euler y es la base de los logaritmos naturales.
+
+Sus primeras cifras son:
+
+2,7182818284590452353602874713527 (y sigue...)
+
+Existen distintas formas de definirlo y calcularlo, a travez de límites, a través del cálculo integral, como serie infinita, como producto infinito, como fracción continua o como límite de una sucesión.
+
+en este caso calcularemos una aproximacion al numero e (con un error arbitrario ingresado por el usuario) utilizando dos de sus tantas formas: 
+
+![v1-2](https://wikimedia.org/api/rest_v1/media/math/render/svg/e5879c2aaf9da6ec7531e0d5aae7f8f6b74bbcdb)   que se expande como   ![v1-2](https://wikimedia.org/api/rest_v1/media/math/render/svg/a446d1b3b4dc4e6a49076a0c37906af0a0a4222c)
+
+y
+
+![v2](https://wikimedia.org/api/rest_v1/media/math/render/svg/702ea5dfd4a945753a0a9eb1aca38c5c91fe5ab3)
+
 ### Problema:
 
 **Ejemplos:**
