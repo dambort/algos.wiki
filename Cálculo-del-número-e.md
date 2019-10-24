@@ -7,7 +7,7 @@ Sus primeras cifras son:
 
 Existen distintas formas de definirlo y calcularlo, a travez de límites, a través del cálculo integral, como serie infinita, como producto infinito, como fracción continua o como límite de una sucesión.
 
-en este caso calcularemos una aproximacion al numero e (con un error arbitrario ingresado por el usuario) utilizando dos de sus tantas formas: 
+en este caso calcularemos una aproximacion al numero e utilizando dos de sus tantas formas: 
 
 ![v1-2](https://wikimedia.org/api/rest_v1/media/math/render/svg/e5879c2aaf9da6ec7531e0d5aae7f8f6b74bbcdb)   que se expande como   ![v1-2](https://wikimedia.org/api/rest_v1/media/math/render/svg/a446d1b3b4dc4e6a49076a0c37906af0a0a4222c)
 
@@ -16,6 +16,7 @@ y
 ![v2](https://wikimedia.org/api/rest_v1/media/math/render/svg/702ea5dfd4a945753a0a9eb1aca38c5c91fe5ab3)
 
 ### Problema:
+dado un error arbitrario, calcular una aproximación al número
 
 **Ejemplos:**
 1. Si 
@@ -25,7 +26,7 @@ Salida:
 Salida:
 
 ### Idea del algoritmo:
-
+El algoritmo va calculando y sumando los términos de la sucesión hasta que el valor del termino sea menor al valor del error ingresado 
 
 ### Código
 Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/).
@@ -39,8 +40,8 @@ Disponible en [ejemplo búsqueda lineal](https://github.com/dambort/algos), [cá
 -
 
 ### Problemas en sitios jueces que se pueden resolver con búsqueda lineal de un elemento en un vector.
-* https://omegaup.com/arena/problem/Numero-e/#problems
-* https://omegaup.com/arena/problem/Numero-e-version-2/#problems
+* OmegaUp [Número e](https://omegaup.com/arena/problem/Numero-e/#problems)
+* OmegaUp: [Número e versión 2](https://omegaup.com/arena/problem/Numero-e-version-2/#problems)
 
 Colaborador autor del artículo: 
 
