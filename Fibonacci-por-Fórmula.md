@@ -18,6 +18,8 @@
 
 La sucesión de Fibonacci es una sucesión infinita de números naturales que tiene la particularidad de aparecer frecuentemente en la naturaleza. Para obtener un determinado termino de la sucesión se deben sumar los 2 términos inmediatamente anteriores a este. Dado un **n** que indicara la posición que queremos averiguar, calcularemos el **n-esimo** termino utilizando la [formula](https://quantdare.com/wp-content/uploads/2014/09/sin-tc3adtulo5.png):
 
+![formula](https://quantdare.com/wp-content/uploads/2014/09/sin-tc3adtulo5.png)
+
 **T(n) = ƒ(n) = ( ((1+√5)/2)^n - ((1-√5)/2)^n ) / √5**
 
 siendo T(n) el termino en la posición n.
