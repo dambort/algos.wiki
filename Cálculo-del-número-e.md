@@ -13,7 +13,7 @@ en este caso calcularemos una aproximacion al numero e utilizando dos de sus tan
 
 y
 
-![v2](https://wikimedia.org/api/rest_v1/media/math/render/svg/702ea5dfd4a945753a0a9eb1aca38c5c91fe5ab3)
+![v2](https://wikimedia.org/api/rest_v1/media/math/render/svg/702ea5dfd4a945753a0a9eb1aca38c5c91fe5ab3)   que se expande como   ![]()
 
 ### Problema:
 dado un error arbitrario, calcular una aproximación al número
