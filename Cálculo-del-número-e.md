@@ -15,6 +15,20 @@ y
 
 ![v2](https://wikimedia.org/api/rest_v1/media/math/render/svg/702ea5dfd4a945753a0a9eb1aca38c5c91fe5ab3)   que se expande como   ![]()
 
+<b>e = <sup>1</sup>/<sub>(2 * 1!)</sub> + <sup>4</sup>/<sub>(2 * 2!)</sub> + 9/(2\*3!) + 16/(2*4!) + ........</b>
+
+<https://github.com/>
+
+<i>L<sup>A</sup>T<sub>E</sub>X</i>
+
+    <math>L^AT_EX</math>    
+
+    <math>L^AT_EX</math>    
+
+> character
+
+    cout << papu   
+
 ### Problema:
 dado un error arbitrario, calcular una aproximación al número
 
@@ -46,3 +60,8 @@ Disponible en [ejemplo búsqueda lineal](https://github.com/dambort/algos), [cá
 Colaborador autor del artículo: 
 
 -
+***
+
+***
+
+***
