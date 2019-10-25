@@ -13,15 +13,8 @@ en este caso calcularemos una aproximacion al numero e utilizando dos de sus tan
 
 y
 
-![v2](https://wikimedia.org/api/rest_v1/media/math/render/svg/702ea5dfd4a945753a0a9eb1aca38c5c91fe5ab3)   que se expande como   ![]()
-
-<b>e = <sup>1</sup>/<sub>(2 * 1!)</sub> + <sup>4</sup>/<sub>(2 * 2!)</sub> + 9/(2\*3!) + 16/(2*4!) + ........</b>
-
-<https://github.com/>
-
-<i>L<sup>A</sup>T<sub>E</sub>X</i>
-
-<math>L^AT_EX</math>    
+![v2](https://wikimedia.org/api/rest_v1/media/math/render/svg/702ea5dfd4a945753a0a9eb1aca38c5c91fe5ab3)   que se expande como   <b>e = <sup>1<sup>2</sup></sup>/<sub>(2\*1!)</sub> + <sup>2<sup>2</sup></sup>/<sub>(2\*2!)</sub> + <sup>3<sup>2</sup></sup>/<sub>(2\*3!)</sub> + <sup>4<sup>2</sup></sup>/<sub>(2\*4!)</sub> + ....</b>
+ 
 
 ### Problema:
 dado un error arbitrario, calcular una aproximación al número
