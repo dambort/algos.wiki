@@ -21,13 +21,7 @@ y
 
 <i>L<sup>A</sup>T<sub>E</sub>X</i>
 
-    <math>L^AT_EX</math>    
-
-    <math>L^AT_EX</math>    
-
-> character
-
-    cout << papu   
+<math>L^AT_EX</math>    
 
 ### Problema:
 dado un error arbitrario, calcular una aproximación al número
@@ -60,8 +54,3 @@ Disponible en [ejemplo búsqueda lineal](https://github.com/dambort/algos), [cá
 Colaborador autor del artículo: 
 
 -
-***
-
-***
-
-***
