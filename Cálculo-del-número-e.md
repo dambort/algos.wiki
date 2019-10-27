@@ -20,14 +20,26 @@ y
 dado un error arbitrario, calcular una aproximación al número
 
 **Ejemplos:**
-1. Si 
-Salida: 
+1. Si x = 1; Salida:<br>
+el valor de e utilizando la primer formula es: 2.0000000000<br>
+el valor de e utilizando la segunda formula es: 0.0000000000
 
-2. Si 
-Salida:
+2. Si x = 10.35; Salida:<br>
+el valor de e utilizando la primer formula es: 2.5000000000<br>
+el valor de e utilizando la segunda formula es: 2.2500000000
+
+3. Si x = -0.01; Salida:<br>
+el valor de e utilizando la primer formula es: 2.7083333333<br>
+el valor de e utilizando la segunda formula es: 2.7125000000
+
+4. Si x = 0.0000001; Salida:<br>
+el valor de e utilizando la primer formula es: 2.7182818011<br>
+el valor de e utilizando la segunda formula es: 2.7182818137
 
 ### Idea del algoritmo:
-El algoritmo va calculando y sumando los términos de la sucesión hasta que el valor del termino sea menor al valor del error ingresado 
+El algoritmo va calculando y sumando los términos de la sucesión hasta que el valor del termino sea menor al valor del error ingresado.
+
+El código también pude editarse para mostrar el valor los términos de las sucesiones.
 
 ### Código
 Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/), [cálculo del número e](https://github.com/dambort/algos/blob/master/calcular-numero-e.cpp).
