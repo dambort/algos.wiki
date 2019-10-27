@@ -30,10 +30,10 @@ Salida:
 El algoritmo va calculando y sumando los términos de la sucesión hasta que el valor del termino sea menor al valor del error ingresado 
 
 ### Código
-Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/).
+Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/), [cálculo del número e](https://github.com/dambort/algos/blob/master/calcular-numero-e.cpp).
 
 ### Ejemplo de uso
-Disponible en [ejemplo búsqueda lineal](https://github.com/dambort/algos), [cálculo del número e]().
+Disponible en [ejemplo calcular número e](https://github.com/dambort/algos/blob/master/demo-calcular-numero-e.cpp),
 
 **Complejidad:** -
 
@@ -44,6 +44,6 @@ Disponible en [ejemplo búsqueda lineal](https://github.com/dambort/algos), [cá
 * OmegaUp [Número e](https://omegaup.com/arena/problem/Numero-e/#problems)
 * OmegaUp: [Número e versión 2](https://omegaup.com/arena/problem/Numero-e-version-2/#problems)
 
-Colaborador autor del artículo: 
+Colaborador del artículo: 
 
--
+- https://es.wikipedia.org/wiki/N%C3%BAmero_e
