@@ -21,6 +21,8 @@ Salida: El numero en base 8 es: 52
 
 La función **_"convertir_base()"_** recibe como parámetros un numero, una base de entrada y una base de salida, dependiendo de la base de entrada y salida llama a la función **_"base_a_decimal()"_** o **_"decimal_a_base()"_** para realizar la conversión.
 
+_Si el numero ingresado no pertenese a la base de entrada se mostrara un error y la funcion **_"base_a_decimal()"_** retornara 0_
+
 ### Código
 Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/busqueda-lineal.cpp), [Conversión de Bases](https://github.com/dambort/algos/blob/master/conversion-de-bases.cpp)
 
