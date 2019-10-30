@@ -21,4 +21,4 @@ Disponible en [ejemplo de suma maxima subarreglo](https://github.com/dambort/alg
 **Complejidad:** O(n), existen alternativas mas intuitivas pero con complejidades de tipo O(n²) y O(n³).
 
 ### Fuente
-Laaksonen, A. 2018, Competitive Progremmer's Handbook.
+Laaksonen, A. 2018, Competitive Programmer's Handbook.
