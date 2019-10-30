@@ -34,12 +34,12 @@ _Lista en proceso de creación, organización, ampliación, etc...!_
 * [Triángulo de Pascal.](https://github.com/dambort/algos/wiki/Triangulo-Pascal)
 
 Raíz Cuadrada.
-* [Cálculo del número e](https://github.com/dambort/algos/wiki/C%C3%A1lculo-del-n%C3%BAmero-e)(gonzalo)
+* [Cálculo del número e](https://github.com/dambort/algos/wiki/C%C3%A1lculo-del-n%C3%BAmero-e)
 * [Aproximacion PI Gottfried Leibniz](https://github.com/dambort/algos/wiki/Aproximacion-PI-Gottfried-Leibniz)
 
 ### Operaciones sobre Vectores
 * [Búsqueda Secuencial o Lineal](https://github.com/dambort/algos/wiki/B%C3%BAsqueda-Lineal)
-* [Búsqueda Binaria](https://github.com/dambort/algos/wiki/B%C3%BAsqueda-Binaria) (en construcción)
+* [Búsqueda Binaria](https://github.com/dambort/algos/wiki/B%C3%BAsqueda-Binaria)
 * [Merge de dos vectores](https://github.com/dambort/algos/wiki/Merge-de-2-vectores)
 * [Ordenamiento Burbuja](https://github.com/dambort/algos/wiki/Ordenamiento-Burbuja)
 * [Ordenamiento Selección](https://github.com/dambort/algos/wiki/Ordenamiento-Seleccion)
