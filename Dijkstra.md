@@ -23,3 +23,11 @@ Donde V es la cantidad de vértices y E la cantidad de arcos del grafo.
 * [URI online judge – “Route Change”]
 
     (https://www.urionlinejudge.com.br/judge/es/problems/view/1123)
+
+
+### Colaborador autor del artículo: 
+
+Emilio Musso.
+
+### Fecha ultima modificación: 
+26 de Noviembre de 2019.
