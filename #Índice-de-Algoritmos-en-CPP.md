@@ -30,7 +30,7 @@ _Lista en proceso de creación, organización, ampliación, etc...!_
 * Factorial ([iterativo](https://github.com/dambort/algos/wiki/Factorial-Iterativo) y [recursivo](https://github.com/dambort/algos/wiki/Factorial-Recursivo))
 * Fibonacci ([iterativo](https://github.com/dambort/algos/wiki/Fibonacci-Iterativo) y [recursivo](https://github.com/dambort/algos/wiki/Fibonacci-Recursivo))
 * Fibonacci [por fórmula](https://github.com/dambort/algos/wiki/Fibonacci-por-F%C3%B3rmula)
-* Potencia de base y exponente entero (iterativo y recursivo)
+* Potencia de base y exponente entero ([iterativo](https://github.com/dambort/algos/wiki/Potencia-de-base-y-exponente-entero-iterativa) y [recursivo](https://github.com/dambort/algos/wiki/Potencia-de-base-y-exponente-entero-recursiva))
 * [Triángulo de Pascal.](https://github.com/dambort/algos/wiki/Triangulo-Pascal)
 
 Raíz Cuadrada.
@@ -57,6 +57,6 @@ Raíz Cuadrada.
 
 ### Recursión:
 * [Torres de Hanoi](https://github.com/dambort/algos/wiki/Torres-de-Hanoi)
-* [Potencia de base y exponente entero](https://github.com/dambort/algos/wiki/Potencia-de-base-y-exponente-entero-iterativa)
+* [Potencia de base y exponente entero](https://github.com/dambort/algos/wiki/Potencia-de-base-y-exponente-entero-recursiva-con-propiedades)
 * [Búsqueda Binaria en versión recursiva](https://github.com/dambort/algos/wiki/B%C3%BAsqueda-Binaria-Recursiva).
 
