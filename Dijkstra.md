@@ -18,6 +18,8 @@ Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos)
 Donde V es la cantidad de vértices y E la cantidad de arcos del grafo.
 ## Problemas en sitios jueces que se pueden resolver con Dijkstra
 * [UVA online judge – “Sending email”]
-![](file:///C:/Users/Emilio/Desktop/Untitled%20Diagram.png)(https://onlinejudge.org/external/109/10986.pdf)
+
+   ![](file:///C:/Users/Emilio/Desktop/Untitled%20Diagram.png)(https://onlinejudge.org/external/109/10986.pdf)
 * [URI online judge – “Route Change”]
- (https://www.urionlinejudge.com.br/judge/es/problems/view/1123)
+
+    (https://www.urionlinejudge.com.br/judge/es/problems/view/1123)
