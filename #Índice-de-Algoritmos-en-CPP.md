@@ -51,12 +51,12 @@ Raíz Cuadrada.
 
 ### Matrices
 * [Multiplicación de Matrices.](https://github.com/dambort/algos/wiki/Producto-Matrices)
-* Fila de suma máxima en una matriz
-* Columna de suma máxima en una matriz
+* [Fila de suma máxima en una matriz.](https://github.com/dambort/algos/wiki/Fila-de-Suma-Maxima-de-una-Matriz)
+* [Columna de suma máxima en una matriz.](https://github.com/dambort/algos/wiki/Columna-de-Suma-Maxima-de-una-Matriz)
 
 
 ### Recursión:
 * [Torres de Hanoi](https://github.com/dambort/algos/wiki/Torres-de-Hanoi)
-* Potencia de base y exponente entero.
+* [Potencia de base y exponente entero](https://github.com/dambort/algos/wiki/Potencia-de-base-y-exponente-entero-iterativa)
 * [Búsqueda Binaria en versión recursiva](https://github.com/dambort/algos/wiki/B%C3%BAsqueda-Binaria-Recursiva).
 
