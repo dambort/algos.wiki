@@ -16,9 +16,9 @@ sus factores primos son: 7
 
 ### Idea del algoritmo:
 
-Dentro de un bucle, se verifica si el numero ingresado es divisible por el primo mas chico (2), si es así le realiza la divicion, y cuando el numero ingresado ya no sea divisible por 2 
+Dentro de un bucle, se verifica si el numero ingresado es divisible por el primo mas chico (2), si es así le realiza la división, y cuando el numero ingresado ya no sea divisible por 2 el valor del primo mas chico se incrementa hasta el siguiente primo y se repite el proceso mientras el numero ingresado sea mayor a 1.
 
-El algoritmo genera un vector stl, al cual se le va agregando de forma dinámica los valores de los factores primos, el algoritmo puede modificarse para retornar un vector estático o que solo los muestre los valorespor pantalla.
+El algoritmo genera un vector stl, al cual se le va agregando de forma dinámica los valores de los factores primos, el algoritmo puede modificarse para retornar un vector estático o que solo los muestre los valores por pantalla.
 
 ### Código
 Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/), [factorizar en primos](https://github.com/dambort/algos/blob/master/factorizar-en-primos.cpp).
@@ -31,7 +31,7 @@ Disponible en [ejemplo calcular número e](https://github.com/dambort/algos/blob
 ### En Ideone
 -
 
-### Problemas en sitios jueces que se pueden resolver con búsqueda lineal de un elemento en un vector.
+### Problemas en sitios jueces que se pueden resolver con factorización en primos.
 -
 
 Colaborador del artículo: 
