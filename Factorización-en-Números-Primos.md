@@ -15,9 +15,10 @@ sus factores primos son: 2 3 3 5 5 23
 sus factores primos son: 7
 
 ### Idea del algoritmo:
-El algoritmo va calculando y sumando los términos de la sucesión hasta que el valor del termino sea menor al valor del error ingresado.
 
-El código también pude editarse para mostrar el valor los términos de las sucesiones.
+Dentro de un bucle, se verifica si el numero ingresado es divisible por el primo mas chico (2), si es así le realiza la divicion, y cuando el numero ingresado ya no sea divisible por 2 
+
+El algoritmo genera un vector stl, al cual se le va agregando de forma dinámica los valores de los factores primos, el algoritmo puede modificarse para retornar un vector estático o que solo los muestre los valorespor pantalla.
 
 ### Código
 Disponible en [Enciclopedia Algoritmos C++](https://github.com/dambort/algos/blob/master/), [factorizar en primos](https://github.com/dambort/algos/blob/master/factorizar-en-primos.cpp).
